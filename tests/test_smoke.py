@@ -107,7 +107,7 @@ async def run(b, label, w, h):
     msg = unquote((await req.value).url.split("text=", 1)[1])
     listed = [line for line in msg.splitlines() if line.startswith("• ")]
     check(f"{label}: message lists exactly 3", len(listed) == 3 and all(any(f"({c})" in l for l in listed) for c in picked), listed)
-    link = msg.split("My selection: ")[1].strip()
+    link = msg.split("See my list or browse more products: ")[1].strip()
     import json, pathlib
     long = {v: k for k, v in json.loads(pathlib.Path(__file__).parent.parent.joinpath("catalog.json").read_text())["short"].items()}
     codes = [long.get(c, c) for c in parse_qs(urlparse(link).query).get("p", [""])[0].split(",")]

@@ -86,7 +86,7 @@ async def main():
         check("message has name + city (special characters)", "Rām & Sons #1 😀" in msg and "काठमाडौं" in msg)
         check("message lists 2 products with codes", msg.count("• ") == 2 and "(VL" in msg and "(VU" in msg, msg)
         check("message carries the expo tag", "Via: Kathmandu Expo" in msg)
-        link = msg.split("My selection: ")[1].strip()
+        link = msg.split("See my list or browse more products: ")[1].strip()
         check("selection link is one unbroken word", " " not in link and "\n" not in link, link)
         q = parse_qs(urlparse(link).query)
         check("selection link has codes + source", len(q.get("p", [""])[0].split(",")) == 2 and q.get("s") == ["NEP-DEC26"], q)
@@ -138,7 +138,7 @@ async def main():
             await pg.locator("tbody tr").nth(i).click()
         await pg.click("#dock button")
         url, msg = await capture_wa(pg, lambda: pg.click("button.skip"))
-        check("big selection: WhatsApp link stays short and keeps the selection link", len(url) < 2200 and "My selection: " in msg, f"{len(url)} chars, {msg.count('• ')} items")
+        check("big selection: WhatsApp link stays short and keeps the selection link", len(url) < 2200 and "See my list or browse more products: " in msg, f"{len(url)} chars, {msg.count('• ')} items")
         await ctx.close()
         # storage blocked (private mode) + catalogue fails to load
         ctx, pg = await new_page(b, 390, 844)

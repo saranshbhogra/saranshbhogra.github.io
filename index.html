@@ -243,7 +243,7 @@ td.mrp{color:var(--accent-text)}
 .shero{color:var(--on-hero)}
 th{color:#5d6572;font-size:10px}
 th .nt{text-transform:none;letter-spacing:.04em}
-th.ck,td.ck{width:52px;padding:0;text-align:center}
+th.ck,td.ck{width:52px;min-width:44px;padding:0;text-align:center}
 .box{display:inline-block;position:relative;width:28px;height:28px;border-radius:50%;border:1.5px solid #bdb6ae;background:transparent;
   vertical-align:middle;transition:background .15s,border-color .15s}
 .box::before{content:'';position:absolute;left:50%;top:50%;width:12px;height:12px;transform:translate(-50%,-50%);
@@ -269,6 +269,7 @@ tbody tr:focus-visible{outline:2px solid var(--accent-text);outline-offset:-2px}
 .top .wrap{gap:12px}
 #lang{font:inherit;font-size:12.5px;color:#0c1343;background:transparent;border:1px solid #d9d4ce;border-radius:20px;padding:7px 10px;min-height:36px}
 @media(max-width:560px){.top .tag{display:none}}
+@media(max-width:420px){.tb th{letter-spacing:.3px;padding-left:4px;padding-right:4px}.tb td{padding-left:4px;padding-right:4px}.tb th.ck,.tb td.ck{padding:0}}
 .srch{display:flex;align-items:center;gap:10px;margin:26px 0 6px;padding:0 16px;min-height:50px;border:1px solid #dcd7d1;border-radius:12px;background:var(--paper);color:#5d6572}
 .srch:focus-within{border-color:var(--accent-text);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 14%,transparent)}
 .srch input{flex:1;border:0;background:transparent;outline:none;font:inherit;font-size:15px;color:var(--ink);padding:12px 0;min-width:0}
@@ -463,7 +464,7 @@ function showEnquiry(q){
   const srcTag = q.get('s') ? ` · via ${esc((CFG.sources||{})[q.get('s')] || q.get('s'))}` : '';
   const box = document.createElement('main'); box.className = 'wrap enq';
   box.innerHTML = `<div class="enq-head"><div class="eyebrow">Enquiry</div>
-      <h1>${who || 'Customer selection'}</h1><p>${want.size} item(s) selected${srcTag} · rows in colour are what he asked for</p></div>` +
+      <h1>${who || 'Customer selection'}</h1><p>${want.size} item(s) selected${srcTag} · highlighted rows are the selected products</p></div>` +
     out.map(({s,c,p,pi,hit})=>{
       const head = p.head.map(h=>`<th>${headHtml(h)}</th>`).join('');
       const rows = p.rows.map((r,ri)=>{ const qn = hit[ri] && qtyOf[r[p.code_col]];
@@ -472,7 +473,7 @@ function showEnquiry(q){
       return `<article class="card" style="${toneVars(s.color)}"><div class="hd"><div class="nm">${esc(p.name)}<span class="tagS">${esc(s.name)} · ${esc(c.name)}</span></div></div>${ph}
         <div class="tb"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div></article>`;
     }).join('') + (out.length ? '' : '<p class="note">These product codes are no longer in the catalogue.</p>') +
-    `<p style="margin:26px 0"><a class="pdfbtn" href="./">Open full catalogue</a></p>`;
+    `<p style="margin:26px 0"><a class="pdfbtn" href="./">Browse the full catalogue</a></p>`;
   document.querySelector('footer').before(box);
 }
 
@@ -596,7 +597,7 @@ function send(skip){
                (f.Name ? '&n=' + encodeURIComponent(f.Name) : '') + (f.City ? '&c=' + encodeURIComponent(f.City) : '') + (SRC ? '&s=' + encodeURIComponent(SRC) : '') +
                (all.some(v=>v.q) ? '&q=' + list(all.filter(v=>v.c).map(v=>v.q||'')) : '') + (type ? '&t=' + encodeURIComponent(type) : '');
   const via = SRC ? `\nVia: ${(CFG.sources||{})[SRC] || SRC}` : '';
-  const build = lines => `Hi ${CFG.brand},${who ? ' ' + who : ''}\nI'm interested in:\n${lines}${via}\n\nMy selection: ${view}`;
+  const build = lines => `Hi ${CFG.brand},${who ? ' ' + who : ''}\nI'm interested in:\n${lines}${via}\n\nSee my list or browse more products: ${view}`;
   const LIMIT = 1800;  // keep the WhatsApp link short enough for every phone
   const full = all.map(v=>`• ${v.s} · ${v.t}${v.c?' ('+v.c+')':''}${qtxt(v)}`);
   const short = all.map(v=>`• ${v.c || v.t}${v.q ? ' × ' + v.q : ''}`);
