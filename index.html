@@ -464,7 +464,7 @@ function showEnquiry(q){
   const srcTag = q.get('s') ? ` · via ${esc((CFG.sources||{})[q.get('s')] || q.get('s'))}` : '';
   const box = document.createElement('main'); box.className = 'wrap enq';
   box.innerHTML = `<div class="enq-head"><div class="eyebrow">Enquiry</div>
-      <h1>${who || 'Customer selection'}</h1><p>${want.size} item(s) selected${srcTag} · highlighted rows are the selected products</p></div>` +
+      <h1>${who || 'Selected products'}</h1><p>${want.size} item(s) selected${srcTag} · highlighted rows are the selected products</p></div>` +
     out.map(({s,c,p,pi,hit})=>{
       const head = p.head.map(h=>`<th>${headHtml(h)}</th>`).join('');
       const rows = p.rows.map((r,ri)=>{ const qn = hit[ri] && qtyOf[r[p.code_col]];
@@ -594,8 +594,7 @@ function send(skip){
   const codes = all.map(v=>v.c).filter(Boolean);
   const list = a => a.map(encodeURIComponent).join(',');
   const view = location.origin + location.pathname + '?p=' + list(codes.map(c=>(DATA.short||{})[c] || c)) +
-               (f.Name ? '&n=' + encodeURIComponent(f.Name) : '') + (f.City ? '&c=' + encodeURIComponent(f.City) : '') + (SRC ? '&s=' + encodeURIComponent(SRC) : '') +
-               (all.some(v=>v.q) ? '&q=' + list(all.filter(v=>v.c).map(v=>v.q||'')) : '') + (type ? '&t=' + encodeURIComponent(type) : '');
+               (all.some(v=>v.q) ? '&q=' + list(all.filter(v=>v.c).map(v=>v.q||'')) : '');
   const via = SRC ? `\nVia: ${(CFG.sources||{})[SRC] || SRC}` : '';
   const build = lines => `Hi ${CFG.brand},${who ? ' ' + who : ''}\nI'm interested in:\n${lines}${via}\n\nSee my list or browse more products: ${view}`;
   const LIMIT = 1800;  // keep the WhatsApp link short enough for every phone

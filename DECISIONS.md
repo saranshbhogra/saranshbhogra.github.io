@@ -12,4 +12,5 @@
 - 2026-12-18: Series pages: banner in the series colour with a diagonal cut in the second colour and the first product photo; feature strip with four icons; thin category bars in the second colour; certification row at the end. Product cards, the select control, tones and the home page unchanged.
 - 2026-12-18: Enquiry link uses short codes in ?p= (L3, C7: series letter + number). The list lives in the build repo and only grows, so a code never changes meaning. Old ?e= links with full codes still open.
 - 2026-12-18: Site moved to the root address saranshbhogra.github.io. vivcon-catalog redirects every path, query and hash here. New QR and poster point to the root.
+- 2026-12-18: WhatsApp link carries only products (?p=) and quantities (?q=); name, city, type and expo are in the message text. Older links with n, c, t and s still show them. The stall QR (?src=NEP-DEC26) is unchanged.
 - 2026-12-18: Work on main only; other branches deleted. Screenshots and work notes stay out of this repo.

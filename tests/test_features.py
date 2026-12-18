@@ -95,14 +95,14 @@ async def run(b, w, h, label):
     check(f"{label}: message has business type", "(Distributor)" in msg)
     link = next((l for l in msg.split() if "?p=" in l), "")
     lq = parse_qs(urlparse(link).query)
-    check(f"{label}: link has q and t", lq.get("q") and lq.get("t") == ["Distributor"], link)
+    check(f"{label}: link keeps quantities, drops name/city/type/source", lq.get("q") and set(lq) == {"p", "q"}, link)
     check(f"{label}: link uses short codes, commas not encoded", "%2C" not in link and all(len(c) <= 4 for c in lq["p"][0].split(",")), link)
 
     # salesman view shows them
     await pg.goto(link.replace("https://saranshbhogra.github.io/vivcon-catalog/", BASE))
     await pg.wait_for_timeout(800)
     body = await pg.inner_text("body")
-    check(f"{label}: enquiry view shows type", "Distributor" in body)
+    check(f"{label}: enquiry view without details says Selected products", "Selected products" in body)
     check(f"{label}: enquiry view shows qty pill", await pg.locator(".qpill").count() >= 1)
     short_rows = await pg.locator("tr.sel").count()
 
@@ -111,6 +111,9 @@ async def run(b, w, h, label):
     await pg.goto(BASE + "?e=" + long)
     await pg.wait_for_timeout(800)
     check(f"{label}: old ?e= link still works", await pg.locator("tr.sel").count() == short_rows == 2, (short_rows, long))
+    await pg.goto(BASE + "?e=VL107&n=Old&t=Distributor&s=NEP-DEC26")
+    await pg.wait_for_timeout(800)
+    check(f"{label}: old link with name and type still shows them", "Distributor" in await pg.inner_text("body") and "Old" in await pg.inner_text("body"))
 
     # language
     await pg.goto(BASE)

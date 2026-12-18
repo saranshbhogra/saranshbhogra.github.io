@@ -89,7 +89,7 @@ async def main():
         link = msg.split("See my list or browse more products: ")[1].strip()
         check("selection link is one unbroken word", " " not in link and "\n" not in link, link)
         q = parse_qs(urlparse(link).query)
-        check("selection link has codes + source", len(q.get("p", [""])[0].split(",")) == 2 and q.get("s") == ["NEP-DEC26"], q)
+        check("selection link has only the codes, short", len(q.get("p", [""])[0].split(",")) == 2 and set(q) <= {"p", "q"}, q)
         # coming back from WhatsApp (page reloads) keeps the selection
         await pg.goto(BASE + "#lite"); await pg.reload(); await pg.wait_for_selector("tbody tr")
         check("selection survives the trip to WhatsApp", (await pg.inner_text("#cnt")) == "2")
@@ -110,7 +110,7 @@ async def main():
         await pg.wait_for_selector(".enq .card")
         check("enquiry view shows 2 products", await pg.locator(".enq .card").count() == 2)
         check("enquiry view highlights 2 rows", await pg.locator(".enq tr.sel").count() == 2)
-        check("enquiry view shows name + source", "Kathmandu Expo" in await pg.inner_text(".enq-head"))
+        check("enquiry view from the short link says Selected products", "Selected products" in await pg.inner_text(".enq-head"))
         check("enquiry view hides the form", await pg.evaluate("document.getElementById('dock').hidden && document.getElementById('ov').hidden"))
         # hostile / broken links
         await pg.goto(BASE + "?e=XX999&n=%3Cimg%20src%3Dx%20onerror%3Dalert(1)%3E")
