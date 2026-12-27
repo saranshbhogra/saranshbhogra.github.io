@@ -1361,7 +1361,6 @@
        ],
        "code_col": 2,
        "images": [
-        "img/06-switches-sockets-sockets-2-pin-socket.webp",
         "img/06-switches-sockets-sockets-5-pin-socket.webp",
         "img/06-switches-sockets-sockets-13a-universal-socket.webp",
         "img/06-switches-sockets-sockets-6-16a-multi-socket-porcelain-base.webp"
@@ -1446,7 +1445,6 @@
        "code_col": 2,
        "images": [
         "img/06-switches-sockets-accessories-indicator.webp",
-        "img/06-switches-sockets-accessories-usb-charger-socket.webp",
         "img/06-switches-sockets-accessories-4-step-regulator.webp",
         "img/06-switches-sockets-accessories-25a-motor-starter.webp"
        ]
@@ -1509,9 +1507,7 @@
        "code_col": 1,
        "images": [
         "img/06-switches-sockets-accessories-pin-top.webp",
-        "img/06-switches-sockets-accessories-male-female.webp",
-        "img/06-switches-sockets-accessories-6a-3-pin-top.webp",
-        "img/06-switches-sockets-accessories-16a-3-pin-top.webp"
+        "img/06-switches-sockets-accessories-male-female.webp"
        ]
       },
       {
@@ -1700,9 +1696,7 @@
        ],
        "code_col": 1,
        "images": [
-        "img/07-modular-switchplates-holders-angle-holder.webp",
         "img/07-modular-switchplates-holders-batten-holder.webp",
-        "img/07-modular-switchplates-holders-jumbo-batten-holder.webp",
         "img/07-modular-switchplates-holders-4-x-4-ceiling-holder.webp"
        ]
       }
@@ -3132,7 +3126,6 @@
        ],
        "code_col": 2,
        "images": [
-        "img/06-switches-sockets-sockets-2-pin-socket.webp",
         "img/06-switches-sockets-sockets-5-pin-socket.webp",
         "img/06-switches-sockets-sockets-13a-universal-socket.webp",
         "img/06-switches-sockets-sockets-6-16a-multi-socket-porcelain-base.webp"
@@ -3217,7 +3210,6 @@
        "code_col": 2,
        "images": [
         "img/06-switches-sockets-accessories-indicator.webp",
-        "img/06-switches-sockets-accessories-usb-charger-socket.webp",
         "img/06-switches-sockets-accessories-4-step-regulator.webp",
         "img/06-switches-sockets-accessories-25a-motor-starter.webp"
        ]
@@ -3280,9 +3272,7 @@
        "code_col": 1,
        "images": [
         "img/06-switches-sockets-accessories-pin-top.webp",
-        "img/06-switches-sockets-accessories-male-female.webp",
-        "img/06-switches-sockets-accessories-6a-3-pin-top.webp",
-        "img/06-switches-sockets-accessories-16a-3-pin-top.webp"
+        "img/06-switches-sockets-accessories-male-female.webp"
        ]
       },
       {
@@ -3472,9 +3462,7 @@
        ],
        "code_col": 1,
        "images": [
-        "img/07-modular-switchplates-holders-angle-holder.webp",
         "img/07-modular-switchplates-holders-batten-holder.webp",
-        "img/07-modular-switchplates-holders-jumbo-batten-holder.webp",
         "img/07-modular-switchplates-holders-4-x-4-ceiling-holder.webp"
        ]
       }
@@ -3805,7 +3793,7 @@
        "code_col": 1,
        "images": [
         "img/01-home-protection-modular-mcbs-modular-mcb-sp-1.webp",
-        "img/01-home-protection-modular-mcbs-modular-mcb-dp.webp"
+        "img/01-home-protection-modular-mcbs-modular-mcb-plus-dp.webp"
        ]
       },
       {
@@ -4830,7 +4818,6 @@
        ],
        "code_col": 2,
        "images": [
-        "img/06-switches-sockets-sockets-2-pin-socket.webp",
         "img/06-switches-sockets-sockets-5-pin-socket.webp",
         "img/06-switches-sockets-sockets-13a-universal-socket.webp",
         "img/06-switches-sockets-sockets-6-16a-multi-socket-porcelain-base.webp"
@@ -4915,7 +4902,6 @@
        "code_col": 2,
        "images": [
         "img/06-switches-sockets-accessories-indicator.webp",
-        "img/06-switches-sockets-accessories-usb-charger-socket.webp",
         "img/06-switches-sockets-accessories-4-step-regulator.webp",
         "img/06-switches-sockets-accessories-25a-motor-starter.webp"
        ]
@@ -4977,10 +4963,8 @@
        ],
        "code_col": 1,
        "images": [
-        "img/06-switches-sockets-accessories-pin-top.webp",
-        "img/06-switches-sockets-accessories-male-female.webp",
-        "img/06-switches-sockets-accessories-6a-3-pin-top.webp",
-        "img/06-switches-sockets-accessories-16a-3-pin-top.webp"
+        "img/06-switches-sockets-accessories-pin-top-plus.webp",
+        "img/06-switches-sockets-accessories-male-female-plus.webp"
        ]
       },
       {
@@ -5046,7 +5030,7 @@
        "code_col": 2,
        "images": [
         "img/06-switches-sockets-extensions-pro-cord-reel.webp",
-        "img/06-switches-sockets-extensions-power-strip.webp"
+        "img/06-switches-sockets-extensions-power-strip-plus.webp"
        ]
       }
      ],
@@ -5193,9 +5177,7 @@
        ],
        "code_col": 1,
        "images": [
-        "img/07-modular-switchplates-holders-angle-holder.webp",
-        "img/07-modular-switchplates-holders-batten-holder.webp",
-        "img/07-modular-switchplates-holders-jumbo-batten-holder.webp",
+        "img/07-modular-switchplates-holders-batten-holder-plus.webp",
         "img/07-modular-switchplates-holders-4-x-4-ceiling-holder.webp"
        ]
       }
@@ -5526,7 +5508,7 @@
        "code_col": 1,
        "images": [
         "img/01-home-protection-modular-mcbs-modular-mcb-sp-1.webp",
-        "img/01-home-protection-modular-mcbs-modular-mcb-dp.webp"
+        "img/01-home-protection-modular-mcbs-modular-mcb-plus-dp.webp"
        ]
       },
       {
@@ -6592,7 +6574,6 @@
        ],
        "code_col": 2,
        "images": [
-        "img/06-switches-sockets-sockets-2-pin-socket.webp",
         "img/06-switches-sockets-sockets-5-pin-socket.webp",
         "img/06-switches-sockets-sockets-13a-universal-socket.webp",
         "img/06-switches-sockets-sockets-6-16a-multi-socket-porcelain-base.webp"
@@ -6677,7 +6658,6 @@
        "code_col": 2,
        "images": [
         "img/06-switches-sockets-accessories-indicator.webp",
-        "img/06-switches-sockets-accessories-usb-charger-socket.webp",
         "img/06-switches-sockets-accessories-4-step-regulator.webp",
         "img/06-switches-sockets-accessories-25a-motor-starter.webp"
        ]
@@ -6739,10 +6719,8 @@
        ],
        "code_col": 1,
        "images": [
-        "img/06-switches-sockets-accessories-pin-top.webp",
-        "img/06-switches-sockets-accessories-male-female.webp",
-        "img/06-switches-sockets-accessories-6a-3-pin-top.webp",
-        "img/06-switches-sockets-accessories-16a-3-pin-top.webp"
+        "img/06-switches-sockets-accessories-pin-top-plus.webp",
+        "img/06-switches-sockets-accessories-male-female-plus.webp"
        ]
       },
       {
@@ -6808,7 +6786,7 @@
        "code_col": 2,
        "images": [
         "img/06-switches-sockets-extensions-ultra-cord-reel.webp",
-        "img/06-switches-sockets-extensions-power-strip-1.webp"
+        "img/06-switches-sockets-extensions-power-strip-plus-1.webp"
        ]
       }
      ],
@@ -6955,9 +6933,7 @@
        ],
        "code_col": 1,
        "images": [
-        "img/07-modular-switchplates-holders-angle-holder.webp",
-        "img/07-modular-switchplates-holders-batten-holder.webp",
-        "img/07-modular-switchplates-holders-jumbo-batten-holder.webp",
+        "img/07-modular-switchplates-holders-batten-holder-plus.webp",
         "img/07-modular-switchplates-holders-4-x-4-ceiling-holder.webp"
        ]
       }
