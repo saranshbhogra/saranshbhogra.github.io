@@ -178,6 +178,8 @@ footer b{color:var(--ink);font-weight:500;border-left:3px solid #2b3c74;padding-
 .card .nm::before{content:'';width:18px;height:2px;background:var(--accent);flex:none}
 .card .ph{padding:18px 22px 22px;gap:14px}
 .card .ph img{height:128px;max-width:120px}
+/* phones: photos that do not fit in one row shrink evenly */
+@media(max-width:719px){.card .ph{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,auto)}.card .ph img{width:100%}}
 @media(min-width:720px){.card{grid-template-columns:1fr 240px}.card .ph{border-left:1px solid #efece9}.card .ph img{height:104px;max-width:100px}}
 .tb{padding:0 14px 10px}
 th{background:transparent;color:var(--muted);font-weight:500;font-size:9.5px;letter-spacing:.14em;padding:12px 8px;border-bottom:1px solid #e8e5e2}
@@ -377,21 +379,24 @@ const L = {
     enquire:'Enquire on WhatsApp', sheetTitle:'Send enquiry', sheetSub:"We'll open WhatsApp with your list — just tap send.",
     Name:'Name', City:'City', btype:'Business type', pick:'Select', qty:'Qty', box:'{n} box', boxes:'{n} boxes',
     send:'Send on WhatsApp', skip:'Skip and send without details', remove:'Remove', fill:'Please fill in all fields, or tap Skip.',
-    fail:"Couldn't load the catalogue. Check your internet and try again.", offline:'Offline — showing the saved catalogue'},
+    fail:"Couldn't load the catalogue. Check your internet and try again.", offline:'Offline — showing the saved catalogue',
+    gone:'One item in this list is no longer in the catalogue.', goneMany:'Some items in this list are no longer in the catalogue.'},
   ne: {eyebrow:'उत्पादन सूची', h1a:'हरेक सर्किटको', h1b:'सुरक्षा।', heroP:'एमसीबी, आइसोलेटर, स्विचगियर, डिस्ट्रिब्युसन बोर्ड, स्विच र सामानहरू — चार सिरिज, एउटै सूची।',
     fullDl:'पूरा सूची डाउनलोड गर्नुहोस्', t1:'ISI प्रमाणित', t2:'१००% आफ्नै उत्पादन', t3:'भारतमा निर्मित', choose:'वा सिरिज छान्नुहोस्', series:'सिरिज',
     search:'खोज्नुहोस्: 63A, DP, VL107', searchIn:'यो सिरिजमा खोज्नुहोस्', none:'कुनै उत्पादन भेटिएन', found:'{n} उत्पादन',
     enquire:'WhatsApp मा सोधपुछ', sheetTitle:'सोधपुछ पठाउनुहोस्', sheetSub:'तपाईंको सूचीसहित WhatsApp खुल्छ — पठाउनुहोस् थिच्नुहोस्।',
     Name:'नाम', City:'शहर', btype:'व्यवसायको प्रकार', pick:'छान्नुहोस्', qty:'मात्रा', box:'{n} बक्स', boxes:'{n} बक्स',
     send:'WhatsApp मा पठाउनुहोस्', skip:'विवरण बिना पठाउनुहोस्', remove:'हटाउनुहोस्', fill:'कृपया सबै भर्नुहोस्, वा विवरण बिना पठाउनुहोस्।',
-    fail:'सूची खुलेन। इन्टरनेट जाँच गरी फेरि प्रयास गर्नुहोस्।', offline:'अफलाइन — सुरक्षित गरिएको सूची देखाइँदै'},
+    fail:'सूची खुलेन। इन्टरनेट जाँच गरी फेरि प्रयास गर्नुहोस्।', offline:'अफलाइन — सुरक्षित गरिएको सूची देखाइँदै',
+    gone:'यस सूचीको एउटा सामान अब क्याटलगमा छैन।', goneMany:'यस सूचीका केही सामान अब क्याटलगमा छैनन्।'},
   hi: {eyebrow:'उत्पाद सूची', h1a:'हर सर्किट की', h1b:'सुरक्षा।', heroP:'एमसीबी, आइसोलेटर, स्विचगियर, डिस्ट्रीब्यूशन बोर्ड, स्विच और एक्सेसरीज़ — चार सीरीज़, एक सूची।',
     fullDl:'पूरी सूची डाउनलोड करें', t1:'ISI प्रमाणित', t2:'100% इन-हाउस निर्माण', t3:'भारत में निर्मित', choose:'या सीरीज़ चुनें', series:'सीरीज़',
     search:'खोजें: 63A, DP, VL107', searchIn:'इस सीरीज़ में खोजें', none:'कोई उत्पाद नहीं मिला', found:'{n} उत्पाद',
     enquire:'WhatsApp पर पूछताछ', sheetTitle:'पूछताछ भेजें', sheetSub:'आपकी सूची के साथ WhatsApp खुलेगा — बस भेजें दबाएँ।',
     Name:'नाम', City:'शहर', btype:'व्यवसाय का प्रकार', pick:'चुनें', qty:'मात्रा', box:'{n} बॉक्स', boxes:'{n} बॉक्स',
     send:'WhatsApp पर भेजें', skip:'बिना विवरण भेजें', remove:'हटाएँ', fill:'कृपया सभी भरें, या बिना विवरण भेजें।',
-    fail:'सूची नहीं खुली। इंटरनेट जाँचें और फिर कोशिश करें।', offline:'ऑफ़लाइन — सेव की गई सूची दिख रही है'}
+    fail:'सूची नहीं खुली। इंटरनेट जाँचें और फिर कोशिश करें।', offline:'ऑफ़लाइन — सेव की गई सूची दिख रही है',
+    gone:'इस सूची का एक उत्पाद अब कैटलॉग में नहीं है।', goneMany:'इस सूची के कुछ उत्पाद अब कैटलॉग में नहीं हैं।'}
 };
 const CATS = {
   ne: {'HOME PROTECTION':'गृह सुरक्षा','CHANGEOVERS & ISO.':'चेन्जओभर र आइसोलेटर','MOUNTING ACCESSORIES':'माउन्टिङ सामग्री','SWITCHGEARS':'स्विचगियर',
@@ -425,8 +430,23 @@ const SRC = (()=>{ const v = new URLSearchParams(location.search).get('src');
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const keep = {load(){try{return new Map(JSON.parse(sessionStorage.getItem('vv_sel')||'[]'))}catch(e){return new Map()}},
-  save(){try{sessionStorage.setItem('vv_sel',JSON.stringify([...sel]))}catch(e){}}};
+// the short code belongs to the product, so a selection made before an update still means the same product
+const keep = {load(){
+    const now = new Map(), read = k => JSON.parse(sessionStorage.getItem(k)||'[]');
+    DATA.series.forEach(s=>s.categories.forEach(c=>c.products.forEach(p=>p.rows.forEach(r=>now.set(DATA.short[r[p.code_col]], item(s,p,r))))));
+    try{
+      const out = new Map(read('vv_sel2').filter(([k])=>now.has(k)).map(([k,v])=>[k,{...now.get(k), q:v.q||''}]));
+      // saved by the page before 28 Dec 2026, with the codes of then; dropped when the name does not fit
+      read('vv_sel').forEach(([,v])=>{ const k = (DATA.legacy||DATA.short)[v.c], n = now.get(k); if (n && n.s === v.s && n.t === v.t && !out.has(k)) out.set(k,{...n, q:v.q||''}); });
+      sessionStorage.removeItem('vv_sel');
+      return out;
+    }catch(e){return new Map()}},
+  save(){try{sessionStorage.setItem('vv_sel2',JSON.stringify([...sel]))}catch(e){}}};
+function item(s,p,r){
+  const pk = p.head.findIndex(h=>/PACKAGING/.test(h));
+  const label = r.filter((v,i)=>i!==p.code_col && !p.head[i].startsWith('MRP') && !/PACKAGING|CARTON|LENGTH/.test(p.head[i]) && v).join(' ');
+  return {t:p.name+' — '+label, c:r[p.code_col]||'', s:s.name, p:pk >= 0 ? r[pk] : '', q:''};
+}
 
 Promise.all([fetch('catalog.json',{cache:'no-cache'}).then(r=>r.json()), fetch('config.json',{cache:'no-cache'}).then(r=>r.json())]).then(([d,c])=>{
   DATA=d; CFG=c; sel = keep.load(); updDock();
@@ -449,10 +469,13 @@ Promise.all([fetch('catalog.json',{cache:'no-cache'}).then(r=>r.json()), fetch('
 });
 
 function showEnquiry(q){
-  // ?p= carries short codes (L3,C7); older links carry full codes in ?e=
-  const long = Object.fromEntries(Object.entries(DATA.short||{}).map(([c,s])=>[s,c]));
-  const codesIn = q.get('p') ? q.get('p').split(',').map(s=>long[s.trim()] || s.trim()) : q.get('e').split(',').map(s=>s.trim());
+  // ?p= carries short codes (L3,C7). Links from before 18 Dec 2026 carry the full codes of then in ?e=: only the
+  // legacy list may read those, today the same code can be another product
+  const long = new Map(Object.entries(DATA.short).map(([c,s])=>[s,c])), legacy = new Map(Object.entries(DATA.legacy||DATA.short));
+  const asked = (q.get('p') || q.get('e')).split(',').map(s=>s.trim());
+  const codesIn = asked.map(s=>long.get(q.get('p') ? s : legacy.get(s)));
   const want = new Set(codesIn.filter(Boolean));
+  const gone = new Set(asked.filter((s,i)=>s && !codesIn[i])).size;
   $('.whero').hidden = true; $('.ticker').hidden = true; $('#home2').hidden = true; $('#sv').hidden = true; $('#ov').hidden = true; $('#dock').hidden = true;
   const out = [];
   DATA.series.forEach(s=>s.categories.forEach(c=>c.products.forEach((p,pi)=>{
@@ -462,11 +485,12 @@ function showEnquiry(q){
   })));
   const who = [q.get('n'), q.get('c'), q.get('t')].filter(Boolean).map(esc).join(' · ');
   const qtyIn = (q.get('q')||'').split(',');
-  const qtyOf = {}; codesIn.forEach((c,i)=>{ if (qtyIn[i]) qtyOf[c] = qtyIn[i]; });
+  const qtyOf = {}; codesIn.forEach((c,i)=>{ if (c && qtyIn[i]) qtyOf[c] = qtyIn[i]; });
+  const goneKey = gone > 1 ? 'goneMany' : 'gone';
   const srcTag = q.get('s') ? ` · via ${esc((CFG.sources||{})[q.get('s')] || q.get('s'))}` : '';
   const box = document.createElement('main'); box.className = 'wrap enq';
   box.innerHTML = `<div class="enq-head"><div class="eyebrow">Enquiry</div>
-      <h1>${who || 'Selected products'}</h1><p>${want.size} item(s) selected${srcTag} · highlighted rows are the selected products</p></div>` +
+      <h1>${who || 'Selected products'}</h1><p>${want.size} item(s) selected${srcTag} · highlighted rows are the selected products</p></div>${gone ? `<p class="note" data-i="${goneKey}">${esc(t(goneKey))}</p>` : ''}` +
     out.map(({s,c,p,pi,hit})=>{
       const head = p.head.map(h=>`<th>${headHtml(h)}</th>`).join('');
       const rows = p.rows.map((r,ri)=>{ const qn = hit[ri] && qtyOf[r[p.code_col]];
@@ -474,7 +498,7 @@ function showEnquiry(q){
       const ph = p.images.length ? `<div class="ph">${p.images.map(i=>`<img src="${i}" alt="" loading="lazy">`).join('')}</div>` : '';
       return `<article class="card" style="${toneVars(s.color)}"><div class="hd"><div class="nm">${esc(p.name)}<span class="tagS">${esc(s.name)} · ${esc(c.name)}</span></div></div>${ph}
         <div class="tb"><table${p.head.length > 5 ? ' class="wide"' : ''}><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div></article>`;
-    }).join('') + (out.length ? '' : '<p class="note">These product codes are no longer in the catalogue.</p>') +
+    }).join('') +
     `<p style="margin:26px 0"><a class="pdfbtn" href="./">Browse the full catalogue</a></p>`;
   document.querySelector('footer').before(box);
 }
@@ -539,12 +563,10 @@ const headHtml = h => esc(headName(h).replace(/\s+/g,' ').replace('MRP (Rs) ','M
 function card(s,c,p,pi,opt){
   opt = opt || {};
   const head = p.head.map(h=>`<th>${headHtml(h)}</th>`).join('');
-  const pk = p.head.findIndex(h=>/PACKAGING/.test(h));
   const rows = p.rows.map((r,ri)=>{
-    const k = [s.name,c.id,pi,ri].join('|');
-    const label = r.filter((v,i)=>i!==p.code_col && !p.head[i].startsWith('MRP') && !/PACKAGING|CARTON|LENGTH/.test(p.head[i]) && v).join(' ');
     if (opt.rows && !opt.rows[ri]) return '';
-    return `<tr tabindex="0" role="checkbox" aria-checked="false" data-k="${esc(k)}" data-t="${esc(p.name+' — '+label)}" data-c="${esc(r[p.code_col]||'')}" data-p="${esc(pk >= 0 ? r[pk] : '')}">
+    const it = item(s,p,r);
+    return `<tr tabindex="0" role="checkbox" aria-checked="false" data-k="${esc(DATA.short[it.c])}" data-s="${esc(it.s)}" data-t="${esc(it.t)}" data-c="${esc(it.c)}" data-p="${esc(it.p)}">
       ${r.map((v,i)=>`<td class="${p.head[i].startsWith('MRP')?'mrp':''}${v?'':' nil'}">${v?esc(v):'—'}</td>`).join('')}<td class="ck"><span class="box"></span></td></tr>`}).join('');
   const ph = p.images.length ? `<div class="ph">${p.images.map(i=>`<img src="${i}" alt="" loading="lazy">`).join('')}</div>` : '';
   const tag = opt.tag ? `<span class="tagS">${esc(s.name)} · ${esc(catName(c.name))}</span>` : '';
@@ -556,7 +578,7 @@ function card(s,c,p,pi,opt){
 function toggle(tr){
   const k = tr.dataset.k;
   if(sel.has(k)) sel.delete(k);
-  else sel.set(k,{t:tr.dataset.t, c:tr.dataset.c, s:k.split('|')[0], p:tr.dataset.p||'', q:''});
+  else sel.set(k,{t:tr.dataset.t, c:tr.dataset.c, s:tr.dataset.s, p:tr.dataset.p||'', q:''});
   tr.classList.toggle('sel', sel.has(k)); tr.setAttribute('aria-checked', sel.has(k));
   updDock();
 }
@@ -595,7 +617,7 @@ function send(skip){
   const all = [...sel.values()];
   const codes = all.map(v=>v.c).filter(Boolean);
   const list = a => a.map(encodeURIComponent).join(',');
-  const view = location.origin + location.pathname + '?p=' + list(codes.map(c=>(DATA.short||{})[c] || c)) +
+  const view = location.origin + location.pathname + '?p=' + list(codes.map(c=>DATA.short[c])) +
                (all.some(v=>v.q) ? '&q=' + list(all.filter(v=>v.c).map(v=>v.q||'')) : '');
   const via = SRC ? `\nVia: ${(CFG.sources||{})[SRC] || SRC}` : '';
   const build = lines => `Hi ${CFG.brand},${who ? ' ' + who : ''}\nI'm interested in:\n${lines}${via}\n\nSee my list or browse more products: ${view}`;
