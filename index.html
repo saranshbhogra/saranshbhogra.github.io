@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Lexend+Deca:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Lexend+Deca:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --accent:#1a4965;          /* changes per series */
@@ -31,6 +31,7 @@
   --paper:#fbfaf9;
   --accent2:#9d9079;
   --wa:#1fa855;
+  --catalogue-header:65px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -288,12 +289,139 @@ select.qty,#btype{font:inherit;font-size:13.5px;border:1px solid #cfd5da;border-
 html:not([lang=en]) [data-i],html:not([lang=en]) .lbl,html:not([lang=en]) .b1{letter-spacing:0!important}
 .sel-list div button{margin-left:auto}
 body.offline .top::after{content:'';display:block;height:3px;background:#c9a86a}
+/* The main catalogue uses the print hierarchy: section, photos, then tables. */
+body{font-family:Inter,system-ui,sans-serif;background:#f8f7f5;color:#17246f}
+header.top{position:sticky;top:0;z-index:24;background:#fbfaf9}
+.top .wrap{height:calc(var(--catalogue-header) - 1px);position:relative}
+.top .tag{color:#17246f;margin-left:16px}
+#productMenu{margin-left:auto;min-width:0;color:#17246f}
+#productMenu summary{list-style:none;display:flex;align-items:center;gap:9px;min-height:44px;padding:5px 12px;border:1px solid #dedbd3;border-radius:6px;font-weight:650;line-height:1.25;cursor:pointer}
+#productMenu summary > span{min-width:0}
+#productMenu summary::-webkit-details-marker{display:none}
+#productMenu summary::after{content:'';width:6px;height:6px;flex:none;border-bottom:1.5px solid;border-right:1.5px solid;transform:translateY(-2px) rotate(45deg)}
+#productMenu[open] summary,#productMenu summary:hover{background:#f0ebe2;border-color:#ac8951}
+.browse-current{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px;font-weight:500;color:#4a5073}
+.product-links{position:absolute;top:calc(100% - 3px);right:18px;width:min(320px,calc(100% - 36px));max-height:64vh;overflow:auto;padding:6px;background:#fbfaf9;border:1px solid #dedbd3;border-radius:8px;box-shadow:0 14px 30px #0c134321}
+.product-links a{display:flex;align-items:center;min-height:44px;padding:7px 12px;border-radius:4px;color:inherit}
+.product-links a:hover,.product-links a:focus-visible{background:#f0ebe2}
+.product-links a[aria-current]{background:#eceff5;font-weight:700;box-shadow:inset 3px 0 #ac8951}
+.sv-head{top:var(--catalogue-header);background:#fbfaf9}
+.cat{scroll-margin-top:calc(var(--catalogue-header) + 110px)}
+.whero,.shero{color:#17246f;background:#f8f7f5;border-bottom:1px solid #c9a86a}
+.shero::after,.whero .eyebrow::before{display:none}
+.whero{background:linear-gradient(115deg,#f8f7f5 30%,#efe9df)}
+.whero::after{right:-168px;top:-175px;width:530px;height:530px;border-color:#c9a86a66;box-shadow:0 0 0 38px #c9a86a14,0 0 0 77px #c9a86a0d;pointer-events:none}
+.whero .wrap{padding-top:34px;padding-bottom:28px;z-index:1}
+.whero .eyebrow,.whero p,.shero .shero-sub{color:#4a5073}
+.whero h1{margin:6px 0;font-family:inherit;font-size:clamp(27px,4vw,40px);font-weight:650}
+.whero h1 em{color:inherit;font-style:normal;font-weight:inherit}
+.whero h1 br{display:none}
+.whero h1 em::before{content:' '}
+.whero p{margin:8px 0 14px}
+.whero .gbtn,.compare-link{display:inline-flex;align-items:center;min-height:42px;padding:0 14px;color:#17246f;border:1px solid #c9a86a;border-radius:6px;font-size:14px;letter-spacing:0;text-transform:none}
+.whero .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.whero .gbtn{margin:0}
+.whero .gbtn span{color:inherit}
+.whero .compare-link{background:#17246f;border-color:#17246f;color:#f8f7f5}
+.whero .gbtn:hover{background:#ede7db}
+.whero .compare-link:hover{background:#26377f}
+.ticker{background:#f8f7f5;color:#17246f;border-bottom:1px solid #e0ddd6}
+.ticker .wrap{white-space:normal;flex-wrap:wrap;column-gap:22px;row-gap:4px;padding-block:8px}
+.srch{border-radius:6px;background:#fbfaf9}
+.series:has(.sc-copy){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:0 0 16px}
+.series .sc:has(.sc-copy){height:auto;min-height:0;color:#17246f;display:grid;justify-items:stretch;align-content:start;padding:10px 10px 12px;background:#fbfaf9;border:1px solid #e3dfd7;border-top:2px solid var(--c);border-radius:8px;box-shadow:none;text-align:left}
+.series .sc:has(.sc-copy):hover{transform:none;box-shadow:none;background:#f1eee8;border-color:var(--c)}
+.sc .sc-photos{display:flex;align-items:center;justify-content:center;min-width:0}
+.sc .sc-photos img{height:clamp(68px,12vw,150px);width:50%;max-width:50%;object-fit:contain;margin:0}
+.sc-copy{padding:0 6px}
+.sc-copy b,.sc-copy small{display:block;font:inherit;color:inherit;letter-spacing:0}
+.sc-copy b{font-size:16px;font-weight:700;border-bottom:1px solid #e3dfd7;padding-bottom:5px;margin:5px 0}
+.sc-copy small{font-size:12px}
+.sc-copy .sc-letters{float:right;color:#4a5073}
+.sc-copy .sc-summary{color:#4a5073;display:block;margin-top:4px;font-size:12px;line-height:1.4}
+.shero .wrap{min-height:120px;padding-block:10px}
+.shero h1,.shero h1 em{color:#17246f}
+.shero-img{background:none;clip-path:none;position:static}
+.sfeat{background:#f8f7f5}
+/* Keep the older single-series and shared-list grids compact on narrow phones. */
+.card,.enq .card{font-family:'DM Sans',Helvetica,Arial,sans-serif;border:0;border-bottom:1px solid #d9dbe1;border-radius:0;box-shadow:none;background:#fbfaf9}
+.card .nm{color:#17246f;font-family:inherit;font-size:16px;text-transform:none;letter-spacing:0}
+.card .ph{border:0;background:transparent}
+@media(min-width:720px){
+  .card,.enq .card{display:block}
+  .card .ph{display:flex;justify-content:center}
+}
+.card .tb th{color:#4a5073;border-bottom-color:#c9a86a}
+.card .tb tbody tr:nth-child(odd) td{background:#f0f1f4}
+.card .tb tbody tr.sel td{background:var(--accent-soft,#e3e9f2)}
+.cat h2 .bar{color:#17246f;border-bottom:1px solid #c9a86a;background:none}
+.cat h2 .b1,.cat h2 .b2{background:none;color:#17246f}
+.catalogue-chapter{padding:30px 0 10px;border-top:1px solid #dedbd3;scroll-margin-top:var(--catalogue-header)}
+.compare-chapter{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:0 0 10px;border-bottom:1px solid #c9a86a}
+.compare-key{display:flex;gap:12px;font-size:12px;color:#4a5073}
+.compare-key span{border-bottom:2px solid var(--series-color);white-space:nowrap}
+.compare-title{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.2}
+.compare-intro{margin:9px 0 22px;color:#4a5073;font-size:14px}
+.compare-section{margin:26px 0 38px}
+.compare-section h3{font-size:clamp(21px,3vw,28px);font-weight:650;text-align:center;margin:0}
+.compare-section .cmp-sub{margin:2px 0 13px;text-align:center;color:#4a5073}
+.compare-pictures{display:grid;grid-template-columns:repeat(var(--photos),minmax(0,1fr));gap:10px;align-items:end;margin:12px auto 18px;max-width:780px}
+.compare-pictures figure{margin:0;text-align:center}
+.compare-pictures img,.compare-pictures .photo-missing{width:100%;height:clamp(58px,15vw,162px);object-fit:contain}
+.compare-pictures img{display:block}
+.photo-missing{display:grid;min-height:inherit;place-items:center;background:#f0f1f4;color:#4a5073;border-radius:6px;font-size:12px}
+.compare-pictures figcaption{font-size:13px;font-weight:650;margin-top:4px}
+.compare-pictures small{display:block;color:#4a5073;font-weight:400}
+.cmp-swatches{display:flex;gap:3px;justify-content:center;margin-top:4px}
+.cmp-swatches span{width:8px;height:8px;background:var(--series-color)}
+.cmp-scroll{max-width:100%;overflow-x:auto;margin:16px 0 20px}
+.cmp-scroll:focus-visible{outline:2px solid #17246f;outline-offset:2px}
+.cmp-table{width:100%;min-width:660px;border-collapse:separate;border-spacing:0;color:#17246f;font-size:14px}
+.cmp-table th,.cmp-table td{border:0;padding:7px 8px;text-align:center;vertical-align:middle}
+.cmp-table thead th{text-transform:none;letter-spacing:0;font-weight:650;color:#17246f;background:#f8f7f5;border-bottom:1px solid #d9dbe1}
+.cmp-table thead .cmp-series{border-bottom:2px solid var(--series-color);min-width:98px}
+.cmp-series small,.cmp-option small,.cmp-group small{display:block;font-weight:400;color:#4a5073;font-size:11px}
+.cmp-table tbody{--row-bg:#fbfaf9}
+.cmp-table tbody:nth-of-type(odd){--row-bg:#eff1f4}
+.cmp-table tbody :is(th,td){background:var(--row-bg)}
+.cmp-table .cmp-group{width:88px;text-align:left;font-size:17px;font-weight:700}
+.cmp-table tbody .cmp-item{text-align:left;min-width:100px;font-weight:650}
+.cmp-table td.cmp-cell{padding:3px 4px}
+.cmp-option{width:100%;min-height:44px;padding:3px 7px;background:transparent;border:1px solid transparent;border-radius:5px;color:#17246f;font:inherit;cursor:pointer;line-height:1.25}
+.cmp-option:hover,.cmp-option:focus-visible{border-color:#17246f}
+.cmp-option[aria-pressed=true]{background:#dfe8f7;border-color:#17246f}
+.cmp-option span{display:block;font-weight:700}
+.cmp-option .cmp-mark{display:inline;margin-left:4px;font-size:15px}
+.cmp-mobile,.cmp-item .cmp-group-inline,.cmp-option .cmp-packing{display:none}
+@media(max-width:700px){
+  .series:has(.sc-copy){grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .top .tag{display:none}
+  #productMenu summary{padding:5px 9px;font-size:13px}
+  .product-links{width:calc(100% - 36px)}
+  .whero .wrap{padding-top:24px;padding-bottom:20px}
+  .whero::after{right:-325px}
+  .catalogue-chapter{padding-top:22px}
+  .compare-section{margin:22px 0 30px}
+  .compare-pictures{gap:5px}
+  .compare-pictures figcaption{font-size:12px}
+  .cmp-option .cmp-packing{display:block}
+  .compare-key{display:none}
+  .cmp-mobile{display:block;color:#4a5073;font-size:13px;margin:8px 0}
+  .cmp-table{min-width:565px}
+  .cmp-table .cmp-group,.cmp-table .cmp-shared{display:none}
+  .cmp-table .cmp-item{position:sticky;left:0;z-index:1;width:112px;border-right:1px solid #d9dbe1}
+  .cmp-item .cmp-group-inline{display:block;font-weight:400;color:#4a5073;font-size:11px}
+}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a href="#"><img src="img/logo.png" alt="Vivcon"></a>
+  <a id="logoHome" href="#"><img src="img/logo.png" alt="Vivcon"></a>
   <span class="tag">Safe · Reliable · Trusted</span>
+  <details id="productMenu" hidden>
+    <summary><span><span data-i="productMenu">Products</span><span class="browse-current" hidden></span></span></summary>
+    <nav class="product-links" aria-label="Product categories"></nav>
+  </details>
   <select id="lang" aria-label="Language"><option value="en">English</option><option value="ne">नेपाली</option><option value="hi">हिन्दी</option></select>
 </div></header>
 
@@ -302,15 +430,17 @@ body.offline .top::after{content:'';display:block;height:3px;background:#c9a86a}
   <div class="eyebrow" data-i="eyebrow">Product Catalogue</div>
   <h1><span data-i="h1a">Protection For</span><br><em data-i="h1b">Every Circuit.</em></h1>
   <p data-i="heroP">MCBs, isolators, switchgears, distribution boards, switches &amp; accessories — four series, one catalogue.</p>
-  <a class="gbtn" id="fullDl" href="#" download><span data-i="fullDl">Download full catalogue</span> <span>→</span></a>
+  <div class="hero-actions">
+    <a id="compareLaunch" class="compare-link" href="#" data-i="compare" hidden>Compare series</a>
+    <a class="gbtn" id="fullDl" href="#" download><span data-i="fullDl">Download full catalogue</span> <span>→</span></a>
+  </div>
 </div></section>
 <div class="ticker"><div class="wrap"><span data-i="t1">ISI Certified</span><span data-i="t2">100% In-house Manufacturing</span><span data-i="t3">Made in India</span></div></div>
 <main id="home2" class="wrap">
   <label class="srch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
     <input id="q" type="search" autocomplete="off" enterkeyhint="search" data-ip="search" placeholder="Search: 63A, DP, VL107, isolator"></label>
   <div id="results" hidden></div>
-  <div id="pick"><div class="lbl" data-i="choose">Or choose a series</div>
-  <div class="series" id="seriesGrid"></div></div>
+  <div id="pick"><div class="series" id="seriesGrid"></div></div>
 </main>
 
 <div id="sv" hidden>
@@ -344,6 +474,8 @@ body.offline .top::after{content:'';display:block;height:3px;background:#c9a86a}
   </div></div>
 </div>
 
+<section id="compare" hidden aria-label="Product catalogue"><div class="wrap" id="compareBody"></div></section>
+
 <footer><div class="wrap">
   <a href="https://www.vivcon.co.in" target="_blank" rel="noopener">www.vivcon.co.in</a>
   <b>ENGINEERED FOR SAFETY<br>BUILT FOR RELIABILITY</b>
@@ -372,9 +504,10 @@ body.offline .top::after{content:'';display:block;height:3px;background:#c9a86a}
 
 <script>
 let DATA, CFG, sel = new Map();
+const byCode = new Map();
 const L = {
-  en: {eyebrow:'Product Catalogue', h1a:'Protection For', h1b:'Every Circuit.', heroP:'MCBs, isolators, switchgears, distribution boards, switches & accessories — four series, one catalogue.',
-    fullDl:'Download full catalogue', t1:'ISI Certified', t2:'100% In-house Manufacturing', t3:'Made in India', choose:'Or choose a series', series:'Series',
+  en: {eyebrow:'Product Catalogue', h1a:'Find your Vivcon', h1b:'series', heroP:'MCBs, isolators, switchgears, distribution boards, switches & accessories — four series, one catalogue.',
+    fullDl:'Download full catalogue', t1:'ISI Certified', t2:'100% In-house Manufacturing', t3:'Made in India', choose:'Browse by series', series:'Series',
     search:'Search: 63A, DP, VL107, isolator', searchIn:'Search this series', none:'No products match', found:'{n} products',
     enquire:'Enquire on WhatsApp', sheetTitle:'Send enquiry', sheetSub:"We'll open WhatsApp with your list — just tap send.",
     Name:'Name', City:'City', btype:'Business type', pick:'Select', qty:'Qty', box:'{n} box', boxes:'{n} boxes',
@@ -398,6 +531,18 @@ const L = {
     fail:'सूची नहीं खुली। इंटरनेट जाँचें और फिर कोशिश करें।', offline:'ऑफ़लाइन — सेव की गई सूची दिख रही है',
     gone:'इस सूची का एक उत्पाद अब कैटलॉग में नहीं है।', goneMany:'इस सूची के कुछ उत्पाद अब कैटलॉग में नहीं हैं।'}
 };
+Object.assign(L.en,{ productMenu:'Products', all:'Catalogue', home:'Catalogue home', chapter:'Product categories',
+  compare:'Compare series', compareHint:'Tap + on the series and variant you want to add to your enquiry.',
+  swipe:'Swipe the table to see all four series.', ask:'Ask', white:'White', colour:'Colour', variant:'Variant',
+  unavailable:'Unavailable', photoSoon:'Photo coming soon' });
+Object.assign(L.hi,{ productMenu:'उत्पाद', all:'कैटलॉग', home:'कैटलॉग होम', chapter:'उत्पाद श्रेणियाँ',
+  compare:'सीरीज़ की तुलना करें', compareHint:'पूछताछ में जोड़ने के लिए चुनी हुई सीरीज़ और मॉडल पर + दबाएँ।',
+  swipe:'चारों सीरीज़ देखने के लिए टेबल स्वाइप करें।', ask:'पूछें', white:'सफ़ेद', colour:'रंगीन', variant:'मॉडल',
+  unavailable:'उपलब्ध नहीं', photoSoon:'फ़ोटो जल्द आएगी' });
+Object.assign(L.ne,{ productMenu:'उत्पादनहरू', all:'क्याटलग', home:'क्याटलग गृह', chapter:'उत्पादनका वर्गहरू',
+  compare:'सिरिज तुलना गर्नुहोस्', compareHint:'सोधपुछमा थप्न चाहेको सिरिज र मोडेलमा + थिच्नुहोस्।',
+  swipe:'चारै सिरिज हेर्न तालिका स्वाइप गर्नुहोस्।', ask:'सोध्नुहोस्', white:'सेतो', colour:'रङ्गीन', variant:'मोडेल',
+  unavailable:'उपलब्ध छैन', photoSoon:'फोटो चाँडै आउँछ' });
 const CATS = {
   ne: {'HOME PROTECTION':'गृह सुरक्षा','CHANGEOVERS & ISO.':'चेन्जओभर र आइसोलेटर','MOUNTING ACCESSORIES':'माउन्टिङ सामग्री','SWITCHGEARS':'स्विचगियर',
        'DISTRIBUTION BOARDS':'डिस्ट्रिब्युसन बोर्ड','SWITCHES & SOCKETS':'स्विच र सकेट','MODULAR SWITCHPLATES & HOLDERS':'मोड्युलर स्विचप्लेट र होल्डर',
@@ -449,21 +594,61 @@ function item(s,p,r){
 }
 
 Promise.all([fetch('catalog.json',{cache:'no-cache'}).then(r=>r.json()), fetch('config.json',{cache:'no-cache'}).then(r=>r.json())]).then(([d,c])=>{
-  DATA=d; CFG=c; sel = keep.load(); updDock();
-  $('#fullDl').href = d.full_pdf;
-  $('#seriesGrid').innerHTML = d.series.map(s=>{
-    const img = (s.categories[0].products[0]||{}).images?.[0] || '';
-    return `<a class="sc" href="#${slug(s.name)}" style="--c:${s.color};--c2:${s.accent2||'#9d9079'}"><i></i>
-      <img src="${img}" alt="" loading="lazy"><b>${esc(s.name.toUpperCase())}</b><span data-i="series">${esc(t('series'))}</span></a>`}).join('');
+  DATA=d; CFG=c;
+  DATA.series.forEach(s=>s.categories.forEach(c=>c.products.forEach(p=>p.rows.forEach(r=>{
+    const entry = item(s,p,r);
+    byCode.set(entry.c,{s,p,r,entry});
+  }))));
+  sel = keep.load(); updDock();
+  $('#fullDl').href = d.main_pdf || d.full_pdf;
+  renderHome();
   renderFields();
   applyLang();
   $('#lang').onchange = e => { LANG = e.target.value; store.set('vv_lang', LANG);
-    applyLang(); renderFields(); if (!$('#sv').hidden) route(); if ($('#q').value) search(); if (document.body.classList.contains('open')) openSheet(); };
+    renderHome(); applyLang(); renderFields();
+    if (!$('.enq')) { renderComparison(); if (!$('#sv').hidden) route(); else search(); }
+    if (document.body.classList.contains('open')) openSheet();
+  };
   let tq; $('#q').oninput = () => { clearTimeout(tq); tq = setTimeout(search, 150); };
   let tq2; $('#q2').oninput = () => { clearTimeout(tq2); tq2 = setTimeout(filterSeries, 150); };
   const q = new URLSearchParams(location.search);
   if (q.get('p') || q.get('e')) { showEnquiry(q); return; }
-  route(); window.addEventListener('hashchange', route);
+  renderComparison();
+  route();
+  window.addEventListener('hashchange', route);
+  let scrollFrame;
+  window.addEventListener('scroll', () => {
+    if (scrollFrame) return;
+    scrollFrame = requestAnimationFrame(() => { scrollFrame = 0; trackCategory(); });
+  }, {passive:true});
+  window.addEventListener('resize', trackCategory);
+  const menu = $('#productMenu');
+  document.addEventListener('click', event => { if (!menu.contains(event.target)) menu.open = false; });
+  menu.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
+  menu.querySelector('nav').onclick = event => {
+    const link = event.target.closest('a');
+    if (!link) return;
+    menu.open = false;
+    menu.querySelector('summary').focus({preventScroll:true});
+    if (link.hash === location.hash) {
+      event.preventDefault();
+      route();
+    }
+  };
+  $('#compareLaunch').onclick = event => {
+    if (event.currentTarget.hash === location.hash) {
+      event.preventDefault();
+      route();
+    }
+  };
+  $('#logoHome').onclick = () => {
+    if (!location.hash) window.scrollTo(0,0);
+  };
 }).catch(()=>{
   $('#seriesGrid').innerHTML = `<p class="note" style="grid-column:1/-1">${esc(t('fail'))} <a href="" style="text-decoration:underline">↻</a></p>`;
 });
@@ -520,13 +705,129 @@ const toneVars = c => { const t = tones(c); return `--accent:${c};--accent-text:
 
 function route(){
   const h = location.hash.slice(1), s = DATA.series.find(x=>slug(x.name)===h);
+  const chapter = h.startsWith('products/') ? document.getElementById(h) : null;
   const R=document.documentElement.style;
   const tv = tones(s ? s.color : '#0c1343', s && s.accent2);
   R.setProperty('--accent', s ? s.color : '#0c1343'); R.setProperty('--accent-text', tv.text); R.setProperty('--accent-fill', tv.fill);
   R.setProperty('--on-fill', tv.on); R.setProperty('--on-hero', tv.hero); R.setProperty('--on-accent2', tv.on2 || '#ffffff'); R.setProperty('--accent2', s && s.accent2 ? s.accent2 : '#9d9079'); R.setProperty('--bronze', s && s.accent2 ? s.accent2 : '#9d9079');
   document.querySelector('meta[name=theme-color]').content = s ? s.color : '#0c1343';
-  $('.whero').hidden = !!s; $('.ticker').hidden = !!s; $('#home2').hidden = !!s; $('#sv').hidden = !s;
-  if(s) renderSeries(s); window.scrollTo(0,0);
+  $('.whero').hidden = !!s; $('.ticker').hidden = !!s; $('#home2').hidden = !!s;
+  $('#sv').hidden = !s;
+  if(s) {
+    $('#compare').hidden = true;
+    renderSeries(s);
+  } else {
+    if (chapter) $('#q').value = '';
+    search();
+  }
+  if (chapter) chapter.scrollIntoView({behavior:'instant'});
+  else window.scrollTo(0,0);
+  trackCategory();
+}
+
+
+function categoryName(category){
+  const old = DATA.series.flatMap(s=>s.categories).find(c=>c.id===category.id || c.id+'lators'===category.id ||
+    c.id.replace(/^modular-/, '')===category.id);
+  return old && LANG !== 'en' ? catName(old.name) : category.name;
+}
+
+function renderHome(){
+  $('#seriesGrid').innerHTML = DATA.series.map((s,i)=>{
+    const design = DATA.print?.series[i];
+    const images = design ? design.images : [s.categories[0]?.products[0]?.images[0]];
+    const photos = images.filter(Boolean).map(src=>`<img src="${esc(src)}" alt="" loading="lazy">`).join('');
+    return `<a class="sc" href="#${slug(s.name)}" style="--c:${s.color}"><div class="sc-photos">${photos}</div>
+      <div class="sc-copy"><b>${esc(s.name)}${design?`<small class="sc-letters">${esc(design.letters)}</small>`:''}</b>
+        ${design?`<small>${esc(design.claim)}</small><span class="sc-summary">${esc(design.text)}</span>`:''}</div></a>`;
+  }).join('');
+  const chapters = DATA.print?.categories || [];
+  const launch = $('#compareLaunch');
+  launch.hidden = !chapters.length;
+  if(chapters.length) launch.href = '#products/' + chapters[0].id;
+}
+
+function comparedPhoto(photo){
+  const squares = photo.series.map(name=>DATA.series.find(s=>s.name===name)).filter(Boolean);
+  return `<figure>${photo.image?`<img src="${esc(photo.image)}" alt="" loading="lazy">`:`<div class="photo-missing">${esc(t('photoSoon'))}</div>`}
+    <figcaption>${esc(photo.name)}${photo.sub?`<small>${esc(photo.sub)}</small>`:''}
+      ${squares.length?`<small class="cmp-swatches" aria-label="${esc(photo.series.join(', '))}">${squares.map(s=>`<span style="--series-color:${s.color}"></span>`).join('')}</small>`:''}</figcaption></figure>`;
+}
+
+function comparedCell(code){
+  if (!code) return `<td class="cmp-cell"><span aria-label="${esc(t('unavailable'))}">—</span></td>`;
+  const option = byCode.get(code), key = DATA.short[code];
+  const prices = option.p.head.flatMap((title,i)=>{
+    if (!title.startsWith('MRP') || !option.r[i]) return [];
+    const kind = /colour/i.test(title) ? t('colour') : /white/i.test(title) ? t('white') : '';
+    return [kind + (kind ? ' ' : '') + '₹' + option.r[i]];
+  });
+  const checked = sel.has(key);
+  const label = [option.entry.s, option.entry.t, code, prices.join(', ') || t('ask')].join(' · ');
+  const carton = option.p.head.findIndex(h=>/CARTON/.test(h));
+  const pack = [option.entry.p, option.r[carton]].filter(Boolean).join(' / ');
+  return `<td class="cmp-cell"><button type="button" class="cmp-option" data-k="${esc(key)}"
+    data-code="${esc(code)}" aria-label="${esc(label)}" aria-pressed="${checked}"><span>${esc(prices.join(' · ') || t('ask'))}<b class="cmp-mark" aria-hidden="true">${checked?'✓':'+'}</b></span>
+    <small>${esc(code)}</small>${pack?`<small class="cmp-packing">${esc(pack)}</small>`:''}</button></td>`;
+}
+
+function comparisonTable(tables){
+  return `<div class="cmp-scroll" tabindex="0" role="region" aria-label="${esc(t('compare'))}"><table class="cmp-table">
+    <thead><tr><th scope="col" class="cmp-group"></th><th scope="col" class="cmp-item">${esc(tables[0].first_column)}</th>
+      <th scope="col" class="cmp-shared">${esc(headName('CODE'))}</th><th scope="col" class="cmp-shared">Pack / carton</th>
+      ${DATA.series.map(s=>`<th scope="col" class="cmp-series" style="--series-color:${s.color}">${esc(s.name)}<small>MRP (₹)</small></th>`).join('')}</tr></thead>
+    ${tables.map(table=>`<tbody>${table.rows.map((row,i)=>{
+      const numbers = [...new Set(row.codes.filter(Boolean).map(code=>code.replace(/^[A-Z]+/,'')))];
+      const group = table.label.replaceAll('|',' ');
+      return `<tr>${i===0?`<th scope="rowgroup" class="cmp-group" rowspan="${table.rows.length}">${esc(group)}<small>${esc(table.small_label.replaceAll('|',' '))}</small></th>`:''}
+        <th scope="row" class="cmp-item"><small class="cmp-group-inline">${esc(group)}</small>${esc(row.item)}</th>
+        <td class="cmp-shared">${esc(numbers.join(' / '))}</td><td class="cmp-shared">${esc([row.pack,row.carton].filter(Boolean).join(' / ') || '—')}</td>
+        ${row.codes.map(comparedCell).join('')}</tr>`;
+    }).join('')}</tbody>`).join('')}</table></div>`;
+}
+
+function renderComparison(){
+  const chapters = DATA.print?.categories || [];
+  const nav = $('.product-links');
+  $('#productMenu').hidden = !chapters.length;
+  nav.setAttribute('aria-label',t('chapter'));
+  nav.innerHTML = chapters.map(c=>`<a href="#products/${esc(c.id)}">${esc(categoryName(c))}</a>`).join('');
+  const root = $('#compareBody');
+  const key = DATA.series.map(s=>`<span style="--series-color:${s.color}">${esc(s.name)}</span>`).join('');
+  root.innerHTML = chapters.map(category=>`<article class="catalogue-chapter" id="products/${esc(category.id)}">
+    <div class="compare-chapter"><h2 class="compare-title">${esc(categoryName(category))}</h2><div class="compare-key">${key}</div></div>` + (category.sections.length ?
+    `<p class="compare-intro">${esc(t('compareHint'))}</p><p class="cmp-mobile">${esc(t('swipe'))}</p>` +
+    category.sections.map(section=>`<section class="compare-section"><h3>${esc(section.heading)}</h3>
+    ${section.line?`<p class="cmp-sub">${esc(section.line.replaceAll('*',''))}</p>`:''}
+    ${section.photos.map(row=>`<div class="compare-pictures" style="--photos:${row.length}">${row.map(comparedPhoto).join('')}</div>`).join('')}
+    ${section.blocks.map(comparisonTable).join('')}</section>`).join('') + `<p class="compare-intro">${esc(DATA.print.price_note)}</p>`
+    : `<p class="compare-intro">${esc(CATS[LANG]?.['FANS ARE COMING SOON'] || category.summary)}</p>`) + '</article>').join('');
+  root.onclick = event => {
+    const button = event.target.closest('button[data-k]');
+    if (button) togglePick(button.dataset.k, byCode.get(button.dataset.code).entry, button);
+  };
+}
+
+function trackCategory(){
+  const links = $('.product-links');
+  const previous = links.querySelector('[aria-current]');
+  const offset = $('.top').offsetHeight + 25;
+  let current = null;
+  if (!$('#compare').hidden) {
+    for (const link of links.children) {
+      const chapter = document.getElementById(link.hash.slice(1));
+      if (chapter.getBoundingClientRect().top > offset) break;
+      current = link;
+    }
+    const scroller = document.scrollingElement;
+    if (scroller.scrollHeight - scroller.scrollTop <= innerHeight + 1) current = links.lastElementChild;
+  }
+  if (previous === current && $('.browse-current').hidden === !current) return;
+  if (previous) previous.removeAttribute('aria-current');
+  if (current) current.setAttribute('aria-current','location');
+  const label = $('.browse-current');
+  label.textContent = current ? current.textContent : '';
+  label.hidden = !current;
 }
 
 function renderSeries(s){
@@ -577,10 +878,29 @@ function card(s,c,p,pi,opt){
 
 function toggle(tr){
   const k = tr.dataset.k;
-  if(sel.has(k)) sel.delete(k);
-  else sel.set(k,{t:tr.dataset.t, c:tr.dataset.c, s:tr.dataset.s, p:tr.dataset.p||'', q:''});
-  tr.classList.toggle('sel', sel.has(k)); tr.setAttribute('aria-checked', sel.has(k));
+  togglePick(k,{t:tr.dataset.t, c:tr.dataset.c, s:tr.dataset.s, p:tr.dataset.p||'', q:''},tr);
+}
+function togglePick(k, entry, control){
+  const added = !sel.has(k);
+  if(added) sel.set(k,{...entry});
+  else sel.delete(k);
+  paintPick(k);
   updDock();
+  const covered = control.getBoundingClientRect().bottom - (innerHeight - $('#dock').offsetHeight - 8);
+  if(added && covered > 0) window.scrollBy(0,covered);
+}
+function paintPick(k){
+  const checked = sel.has(k);
+  document.querySelectorAll('tr[data-k],.cmp-option[data-k]').forEach(control=>{
+    if(control.dataset.k !== k) return;
+    if(control.matches('tr')){
+      control.classList.toggle('sel',checked);
+      control.setAttribute('aria-checked',checked);
+    }else{
+      control.setAttribute('aria-pressed',checked);
+      control.querySelector('.cmp-mark').textContent = checked?'✓':'+';
+    }
+  });
 }
 function updDock(){ keep.save(); $('#cnt').textContent = sel.size; $('#dock').classList.toggle('show', sel.size>0); }
 
@@ -600,7 +920,7 @@ function renderFields(){
     `<label>${esc(t('btype'))}</label><select id="btype" data-f="Type"><option value="">${esc(t('pick'))}</option>${BUYERS.map(b=>`<option value="${esc(b[0])}"${val('Type')===b[0]?' selected':''}>${esc(LANG==='ne'?b[1]:LANG==='hi'?b[2]:b[0])}</option>`).join('')}</select>`;
 }
 function closeSheet(){ document.body.classList.remove('open'); }
-function rm(k){ sel.delete(k); document.querySelectorAll('tbody tr').forEach(tr=>{ if(tr.dataset.k===k){ tr.classList.remove('sel'); tr.setAttribute('aria-checked','false'); } }); updDock(); sel.size?openSheet():closeSheet(); }
+function rm(k){ sel.delete(k); paintPick(k); updDock(); sel.size?openSheet():closeSheet(); }
 
 function send(skip){
   const f = {}; let miss = false;
@@ -617,8 +937,10 @@ function send(skip){
   const all = [...sel.values()];
   const codes = all.map(v=>v.c).filter(Boolean);
   const list = a => a.map(encodeURIComponent).join(',');
-  const view = location.origin + location.pathname + '?p=' + list(codes.map(c=>DATA.short[c])) +
+  const view = new URL(CFG.public_url || location.origin + location.pathname);
+  view.search = 'p=' + list(codes.map(c=>DATA.short[c])) +
                (all.some(v=>v.q) ? '&q=' + list(all.filter(v=>v.c).map(v=>v.q||'')) : '');
+  view.hash = '';
   const via = SRC ? `\nVia: ${(CFG.sources||{})[SRC] || SRC}` : '';
   const build = lines => `Hi ${CFG.brand},${who ? ' ' + who : ''}\nI'm interested in:\n${lines}${via}\n\nSee my list or browse more products: ${view}`;
   const LIMIT = 1800;  // keep the WhatsApp link short enough for every phone
@@ -630,7 +952,9 @@ function send(skip){
     msg = build(short.slice(0, k).join('\n') + `\n+ ${short.length - k} more (see link)`);
   if(CFG.crm_webhook){ try{ fetch(CFG.crm_webhook,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},
       body:JSON.stringify({...f, type, items:[...sel.values()], at:new Date().toISOString(), source: SRC ? 'Exhibition: '+SRC : 'catalogue'})}); }catch(e){} }
-  location.href = `https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(msg)}`;
+  const url = `https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(msg)}`;
+  if (window.top !== window) window.open(url, '_blank', 'noopener');
+  else location.href = url;
 }
 
 const norm = s => String(s).toLowerCase().replace(/\s+/g,' ');
@@ -650,7 +974,10 @@ function matches(s, c, p, toks){
 function search(){
   const toks = norm($('#q').value).trim().split(' ').filter(Boolean);
   const box = $('#results');
-  if (!toks.length || toks.join('').length < 2) { box.hidden = true; box.innerHTML = ''; $('#pick').hidden = false; return; }
+  const active = toks.join('').length >= 2;
+  $('#compare').hidden = !$('#sv').hidden || active || !DATA.print?.categories.length;
+  trackCategory();
+  if (!active) { box.hidden = true; box.innerHTML = ''; $('#pick').hidden = false; return; }
   const out = [];
   DATA.series.forEach(s=>s.categories.forEach(c=>c.products.forEach((p,pi)=>{ const rows = matches(s,c,p,toks); if (rows) out.push(card(s,c,p,pi,{rows, tag:true})); })));
   box.innerHTML = `<p class="found">${esc(out.length ? t('found', out.length) : t('none'))}</p>` + out.slice(0, 40).join('');

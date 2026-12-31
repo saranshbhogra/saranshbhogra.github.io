@@ -8273,5 +8273,3282 @@
   "VU804": "U157",
   "VU805": "U158",
   "VU806": "U159"
- }
+ },
+ "print": {
+  "series": [
+   {
+    "name": "Lite",
+    "letters": "VL",
+    "claim": "Made for every home.",
+    "text": "The essentials, done right. A complete range, with main switches to 200A.",
+    "images": [
+     "img/print-mcb-lite.webp",
+     "img/print-board-spn-double-door-lite.webp"
+    ]
+   },
+   {
+    "name": "Classic",
+    "letters": "VC",
+    "claim": "Made for homes with a finished look.",
+    "text": "Grey-knob MCBs, framed boards, silver-trim switchplates.",
+    "images": [
+     "img/print-mcb-classic.webp",
+     "img/print-board-spn-double-door-classic.webp"
+    ]
+   },
+   {
+    "name": "Pro",
+    "letters": "VP",
+    "claim": "Made for heavier loads.",
+    "text": "Knife-type changeovers, step-type bus-bars, HRC main switches to 600A.",
+    "images": [
+     "img/print-mcb-pro.webp",
+     ""
+    ]
+   },
+   {
+    "name": "Ultra",
+    "letters": "VU",
+    "claim": "Made for places people notice.",
+    "text": "Pro switchgear, our finest design, glass switchplates.",
+    "images": [
+     "img/print-mcb-ultra.webp",
+     "img/print-board-spn-double-door-ultra.webp"
+    ]
+   }
+  ],
+  "categories": [
+   {
+    "name": "Home Protection",
+    "id": "home-protection",
+    "summary": "MCBs|Modular MCBs|RCCBs",
+    "image": "img/print-mcb-lite-tpn.webp",
+    "sections": [
+     {
+      "heading": "MCBs",
+      "line": "*C-curve*, *ISI marked*, *10 kA* in every series",
+      "photos": [
+       [
+        {
+         "name": "Lite",
+         "sub": "Everyday value",
+         "image": "img/print-mcb-lite.webp",
+         "series": []
+        },
+        {
+         "name": "Classic",
+         "sub": "Grey knob, finer finish",
+         "image": "img/print-mcb-classic.webp",
+         "series": []
+        },
+        {
+         "name": "Pro",
+         "sub": "",
+         "image": "img/print-mcb-pro.webp",
+         "series": []
+        },
+        {
+         "name": "Ultra",
+         "sub": "Centre knob, our top design",
+         "image": "img/print-mcb-ultra.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "mcb-sp",
+         "page": "4",
+         "label": "SP",
+         "small_label": "Single pole",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "6A–32A",
+           "codes": [
+            "VL101-106",
+            "VC101-106",
+            "VP101-106",
+            "VU101-106"
+           ],
+           "pack": "12",
+           "carton": "240"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL107",
+            "VC107",
+            "VP107",
+            "VU107"
+           ],
+           "pack": "12",
+           "carton": "240"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL108",
+            "VC108",
+            "VP108",
+            "VU108"
+           ],
+           "pack": "12",
+           "carton": "240"
+          }
+         ]
+        },
+        {
+         "table": "mcb-spn",
+         "page": "4",
+         "label": "SPN",
+         "small_label": "Single + neutral",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "6A–32A",
+           "codes": [
+            "VL109-114",
+            "VC109-114",
+            "VP109-114",
+            "VU109-114"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL115",
+            "VC115",
+            "VP115",
+            "VU115"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL116",
+            "VC116",
+            "VP116",
+            "VU116"
+           ],
+           "pack": "6",
+           "carton": "120"
+          }
+         ]
+        },
+        {
+         "table": "mcb-dp",
+         "page": "4",
+         "label": "DP",
+         "small_label": "Double pole",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "6A–32A",
+           "codes": [
+            "VL117-122",
+            "VC117-122",
+            "VP117-122",
+            "VU117-122"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL123",
+            "VC123",
+            "VP123",
+            "VU123"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL124",
+            "VC124",
+            "VP124",
+            "VU124"
+           ],
+           "pack": "6",
+           "carton": "120"
+          }
+         ]
+        },
+        {
+         "table": "mcb-tp",
+         "page": "4",
+         "label": "TP",
+         "small_label": "Triple pole",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "6A–32A",
+           "codes": [
+            "VL125-130",
+            "VC125-130",
+            "VP125-130",
+            "VU125-130"
+           ],
+           "pack": "4",
+           "carton": "80"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL131",
+            "VC131",
+            "VP131",
+            "VU131"
+           ],
+           "pack": "4",
+           "carton": "80"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL132",
+            "VC132",
+            "VP132",
+            "VU132"
+           ],
+           "pack": "4",
+           "carton": "80"
+          }
+         ]
+        },
+        {
+         "table": "mcb-tpn",
+         "page": "4",
+         "label": "TPN",
+         "small_label": "Triple + neutral",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "6A–32A",
+           "codes": [
+            "VL133-138",
+            "VC133-138",
+            "VP133-138",
+            "VU133-138"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL139",
+            "VC139",
+            "VP139",
+            "VU139"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL140",
+            "VC140",
+            "VP140",
+            "VU140"
+           ],
+           "pack": "3",
+           "carton": "60"
+          }
+         ]
+        },
+        {
+         "table": "mcb-fp",
+         "page": "4",
+         "label": "FP",
+         "small_label": "Four pole",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "6A–32A",
+           "codes": [
+            "VL141-146",
+            "VC141-146",
+            "VP141-146",
+            "VU141-146"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL147",
+            "VC147",
+            "VP147",
+            "VU147"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL148",
+            "VC148",
+            "VP148",
+            "VU148"
+           ],
+           "pack": "3",
+           "carton": "60"
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Modular MCBs",
+      "line": "*SP* and *DP*, *6A to 32A*, *3 kA*",
+      "photos": [
+       [
+        {
+         "name": "Modular MCB",
+         "sub": "",
+         "image": "img/print-modular-mcb.webp",
+         "series": [
+          "Lite",
+          "Classic"
+         ]
+        },
+        {
+         "name": "Modular MCB+",
+         "sub": "",
+         "image": "img/print-modular-mcb-plus.webp",
+         "series": [
+          "Pro",
+          "Ultra"
+         ]
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "modular-mcb",
+         "page": "5",
+         "label": "Modular|MCBs",
+         "small_label": "",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "code",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "SP (6–32A)",
+           "codes": [
+            "VL149-154",
+            "VC149-154",
+            "VP149-154",
+            "VU149-154"
+           ],
+           "pack": "12",
+           "carton": "240"
+          },
+          {
+           "item": "DP (6–32A)",
+           "codes": [
+            "VL155-160",
+            "VC155-160",
+            "VP155-160",
+            "VU155-160"
+           ],
+           "pack": "6",
+           "carton": "120"
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "RCCBs",
+      "line": "*DP* and *FP*, *32A to 63A*",
+      "photos": [
+       [
+        {
+         "name": "RCCB DP",
+         "sub": "",
+         "image": "",
+         "series": []
+        },
+        {
+         "name": "RCCB FP",
+         "sub": "",
+         "image": "",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "rccb-dp",
+         "page": "5",
+         "label": "DP",
+         "small_label": "Double pole",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "code",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "32A",
+           "codes": [
+            "VL161",
+            "VC161",
+            "VP161",
+            "VU161"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL162",
+            "VC162",
+            "VP162",
+            "VU162"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL163",
+            "VC163",
+            "VP163",
+            "VU163"
+           ],
+           "pack": "6",
+           "carton": "120"
+          }
+         ]
+        },
+        {
+         "table": "rccb-fp",
+         "page": "5",
+         "label": "FP",
+         "small_label": "Four pole",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "code",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "32A",
+           "codes": [
+            "VL164",
+            "VC164",
+            "VP164",
+            "VU164"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL165",
+            "VC165",
+            "VP165",
+            "VU165"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL166",
+            "VC166",
+            "VP166",
+            "VU166"
+           ],
+           "pack": "3",
+           "carton": "60"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Changeovers & Isolators",
+    "id": "changeovers-isolators",
+    "summary": "MCB type changeovers|MCB type isolators",
+    "image": "img/print-isolator.webp",
+    "sections": [
+     {
+      "heading": "MCB type range",
+      "line": "Changeovers to *63A*, isolators to *125A*",
+      "photos": [
+       [
+        {
+         "name": "Changeover",
+         "sub": "",
+         "image": "img/print-changeover-mcb-type.webp",
+         "series": [
+          "Lite",
+          "Classic"
+         ]
+        },
+        {
+         "name": "Changeover+",
+         "sub": "",
+         "image": "",
+         "series": [
+          "Pro",
+          "Ultra"
+         ]
+        },
+        {
+         "name": "Isolator",
+         "sub": "",
+         "image": "img/print-isolator.webp",
+         "series": [
+          "Lite",
+          "Classic",
+          "Pro",
+          "Ultra"
+         ]
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "changeover-dp",
+         "page": "6",
+         "label": "DP",
+         "small_label": "Changeover",
+         "first_column": "Rating",
+         "price_columns": "2",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "32A",
+           "codes": [
+            "VL201",
+            "VC201",
+            "VP201",
+            "VU201"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL202",
+            "VC202",
+            "VP202",
+            "VU202"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL203",
+            "VC203",
+            "VP203",
+            "VU203"
+           ],
+           "pack": "6",
+           "carton": "120"
+          }
+         ]
+        },
+        {
+         "table": "changeover-fp",
+         "page": "6",
+         "label": "FP",
+         "small_label": "Changeover",
+         "first_column": "Rating",
+         "price_columns": "2",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "32A (Small)",
+           "codes": [
+            "VL204",
+            "VC204",
+            "VP204",
+            "VU204"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "40A",
+           "codes": [
+            "VL205",
+            "VC205",
+            "VP205",
+            "VU205"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL206",
+            "VC206",
+            "VP206",
+            "VU206"
+           ],
+           "pack": "3",
+           "carton": "60"
+          }
+         ]
+        }
+       ],
+       [
+        {
+         "table": "isolator-dp",
+         "page": "6",
+         "label": "DP",
+         "small_label": "Isolator",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "40A",
+           "codes": [
+            "VL207",
+            "VC207",
+            "VP207",
+            "VU207"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL208",
+            "VC208",
+            "VP208",
+            "VU208"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "80A",
+           "codes": [
+            "VL211",
+            "VC211",
+            "VP211",
+            "VU211"
+           ],
+           "pack": "6",
+           "carton": ""
+          },
+          {
+           "item": "100A",
+           "codes": [
+            "VL212",
+            "VC212",
+            "VP212",
+            "VU212"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "125A",
+           "codes": [
+            "VL213",
+            "VC213",
+            "VP213",
+            "VU213"
+           ],
+           "pack": "6",
+           "carton": ""
+          }
+         ]
+        },
+        {
+         "table": "isolator-fp",
+         "page": "6",
+         "label": "FP",
+         "small_label": "Isolator",
+         "first_column": "Rating",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "40A",
+           "codes": [
+            "VL209",
+            "VC209",
+            "VP209",
+            "VU209"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL210",
+            "VC210",
+            "VP210",
+            "VU210"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "80A",
+           "codes": [
+            "VL214",
+            "VC214",
+            "VP214",
+            "VU214"
+           ],
+           "pack": "6",
+           "carton": ""
+          },
+          {
+           "item": "100A",
+           "codes": [
+            "VL215",
+            "VC215",
+            "VP215",
+            "VU215"
+           ],
+           "pack": "3",
+           "carton": "60"
+          },
+          {
+           "item": "125A",
+           "codes": [
+            "VL216",
+            "VC216",
+            "VP216",
+            "VU216"
+           ],
+           "pack": "6",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Mounting Accessories",
+    "id": "mounting-accessories",
+    "summary": "Plastic, metallic and tiny MCB enclosures|Metal, surface and gang boxes",
+    "image": "img/print-surface-box-3m.webp",
+    "sections": [
+     {
+      "heading": "Enclosures",
+      "line": "Plastic, metallic and tiny MCB",
+      "photos": [
+       [
+        {
+         "name": "Plastic",
+         "sub": "",
+         "image": "img/print-enclosure-plastic.webp",
+         "series": [
+          "Lite",
+          "Classic",
+          "Pro",
+          "Ultra"
+         ]
+        },
+        {
+         "name": "Metallic",
+         "sub": "",
+         "image": "img/print-enclosure-metallic.webp",
+         "series": [
+          "Lite",
+          "Classic",
+          "Pro",
+          "Ultra"
+         ]
+        },
+        {
+         "name": "Tiny MCB",
+         "sub": "Small indicator",
+         "image": "img/print-enclosure-tiny-small-indicator.webp",
+         "series": [
+          "Lite",
+          "Classic"
+         ]
+        },
+        {
+         "name": "Tiny MCB",
+         "sub": "Big indicator",
+         "image": "img/print-enclosure-tiny-big-indicator.webp",
+         "series": [
+          "Pro",
+          "Ultra"
+         ]
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "enclosure-plastic",
+         "page": "7",
+         "label": "Plastic",
+         "small_label": "",
+         "first_column": "Rating",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "SP/DP",
+           "codes": [
+            "VL301",
+            "VC301",
+            "VP301",
+            "VU301"
+           ],
+           "pack": "",
+           "carton": "150"
+          },
+          {
+           "item": "TP/FP",
+           "codes": [
+            "VL302",
+            "VC302",
+            "VP302",
+            "VU302"
+           ],
+           "pack": "",
+           "carton": "150"
+          }
+         ]
+        },
+        {
+         "table": "enclosure-metallic",
+         "page": "7",
+         "label": "Metallic",
+         "small_label": "",
+         "first_column": "Rating",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "DP",
+           "codes": [
+            "VL303",
+            "VC303",
+            "VP303",
+            "VU303"
+           ],
+           "pack": "6",
+           "carton": "200"
+          },
+          {
+           "item": "FP",
+           "codes": [
+            "VL304",
+            "VC304",
+            "VP304",
+            "VU304"
+           ],
+           "pack": "6",
+           "carton": "100"
+          }
+         ]
+        },
+        {
+         "table": "enclosure-tiny",
+         "page": "7",
+         "label": "Tiny MCB",
+         "small_label": "",
+         "first_column": "Rating",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "Small indicator",
+           "codes": [
+            "VL305",
+            "VC305",
+            "",
+            ""
+           ],
+           "pack": "6",
+           "carton": ""
+          },
+          {
+           "item": "Big indicator",
+           "codes": [
+            "",
+            "",
+            "VP305",
+            "VU305"
+           ],
+           "pack": "6",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Metal boxes",
+      "line": "*2M to 18M*",
+      "photos": [
+       [
+        {
+         "name": "3M",
+         "sub": "",
+         "image": "img/print-metal-box-3m.webp",
+         "series": []
+        },
+        {
+         "name": "4M",
+         "sub": "",
+         "image": "img/print-metal-box-4m.webp",
+         "series": []
+        },
+        {
+         "name": "6M",
+         "sub": "",
+         "image": "img/print-metal-box-6m.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "metal-box",
+         "page": "7",
+         "label": "Metal|boxes",
+         "small_label": "",
+         "first_column": "Module",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "2M",
+           "codes": [
+            "VL306",
+            "VC306",
+            "VP306",
+            "VU306"
+           ],
+           "pack": "30",
+           "carton": "240"
+          },
+          {
+           "item": "3M",
+           "codes": [
+            "VL307",
+            "VC307",
+            "VP307",
+            "VU307"
+           ],
+           "pack": "30",
+           "carton": "240"
+          },
+          {
+           "item": "4M",
+           "codes": [
+            "VL308",
+            "VC308",
+            "VP308",
+            "VU308"
+           ],
+           "pack": "20",
+           "carton": "160"
+          },
+          {
+           "item": "6M",
+           "codes": [
+            "VL309",
+            "VC309",
+            "VP309",
+            "VU309"
+           ],
+           "pack": "15",
+           "carton": "120"
+          },
+          {
+           "item": "8M (Sq)",
+           "codes": [
+            "VL310",
+            "VC310",
+            "VP310",
+            "VU310"
+           ],
+           "pack": "10",
+           "carton": "80"
+          },
+          {
+           "item": "8M (Hor)",
+           "codes": [
+            "VL311",
+            "VC311",
+            "VP311",
+            "VU311"
+           ],
+           "pack": "10",
+           "carton": "80"
+          },
+          {
+           "item": "12M",
+           "codes": [
+            "VL312",
+            "VC312",
+            "VP312",
+            "VU312"
+           ],
+           "pack": "10",
+           "carton": "80"
+          },
+          {
+           "item": "18M",
+           "codes": [
+            "VL313",
+            "VC313",
+            "VP313",
+            "VU313"
+           ],
+           "pack": "5",
+           "carton": "40"
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Surface boxes",
+      "line": "*2M to 18M*",
+      "photos": [
+       [
+        {
+         "name": "3M",
+         "sub": "",
+         "image": "img/print-surface-box-3m.webp",
+         "series": []
+        },
+        {
+         "name": "6M",
+         "sub": "",
+         "image": "img/print-surface-box-6m.webp",
+         "series": []
+        },
+        {
+         "name": "12M",
+         "sub": "",
+         "image": "img/print-surface-box-12m.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "surface-box",
+         "page": "8",
+         "label": "Surface|boxes",
+         "small_label": "",
+         "first_column": "Module",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "2M",
+           "codes": [
+            "VL314",
+            "VC314",
+            "VP314",
+            "VU314"
+           ],
+           "pack": "",
+           "carton": "20"
+          },
+          {
+           "item": "3M",
+           "codes": [
+            "VL315",
+            "VC315",
+            "VP315",
+            "VU315"
+           ],
+           "pack": "",
+           "carton": "20"
+          },
+          {
+           "item": "4M",
+           "codes": [
+            "VL316",
+            "VC316",
+            "VP316",
+            "VU316"
+           ],
+           "pack": "",
+           "carton": "20"
+          },
+          {
+           "item": "6M",
+           "codes": [
+            "VL317",
+            "VC317",
+            "VP317",
+            "VU317"
+           ],
+           "pack": "",
+           "carton": "10"
+          },
+          {
+           "item": "8M (Sq)",
+           "codes": [
+            "VL318",
+            "VC318",
+            "VP318",
+            "VU318"
+           ],
+           "pack": "",
+           "carton": "10"
+          },
+          {
+           "item": "8M (Hor)",
+           "codes": [
+            "VL319",
+            "VC319",
+            "VP319",
+            "VU319"
+           ],
+           "pack": "",
+           "carton": "10"
+          },
+          {
+           "item": "12M",
+           "codes": [
+            "VL320",
+            "VC320",
+            "VP320",
+            "VU320"
+           ],
+           "pack": "",
+           "carton": "10"
+          },
+          {
+           "item": "18M",
+           "codes": [
+            "VL321",
+            "VC321",
+            "VP321",
+            "VU321"
+           ],
+           "pack": "",
+           "carton": "5"
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Gang boxes",
+      "line": "*2M to 12M*",
+      "photos": [
+       [
+        {
+         "name": "2M",
+         "sub": "",
+         "image": "img/print-gang-box-2m.webp",
+         "series": []
+        },
+        {
+         "name": "6M",
+         "sub": "",
+         "image": "img/print-gang-box-6m.webp",
+         "series": []
+        },
+        {
+         "name": "12M",
+         "sub": "",
+         "image": "img/print-gang-box-12m.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "gang-box",
+         "page": "8",
+         "label": "Gang|boxes",
+         "small_label": "",
+         "first_column": "Module",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "2M",
+           "codes": [
+            "VL322",
+            "VC322",
+            "VP322",
+            "VU322"
+           ],
+           "pack": "",
+           "carton": "20"
+          },
+          {
+           "item": "3M",
+           "codes": [
+            "VL323",
+            "VC323",
+            "VP323",
+            "VU323"
+           ],
+           "pack": "",
+           "carton": "10"
+          },
+          {
+           "item": "4M",
+           "codes": [
+            "VL324",
+            "VC324",
+            "VP324",
+            "VU324"
+           ],
+           "pack": "",
+           "carton": "10"
+          },
+          {
+           "item": "6M",
+           "codes": [
+            "VL325",
+            "VC325",
+            "VP325",
+            "VU325"
+           ],
+           "pack": "",
+           "carton": "10"
+          },
+          {
+           "item": "8M (Sq)",
+           "codes": [
+            "VL326",
+            "VC326",
+            "VP326",
+            "VU326"
+           ],
+           "pack": "",
+           "carton": "10"
+          },
+          {
+           "item": "8M (Hor)",
+           "codes": [
+            "VL327",
+            "VC327",
+            "VP327",
+            "VU327"
+           ],
+           "pack": "",
+           "carton": "10"
+          },
+          {
+           "item": "12M",
+           "codes": [
+            "VL328",
+            "VC328",
+            "VP328",
+            "VU328"
+           ],
+           "pack": "",
+           "carton": "10"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Switchgears",
+    "id": "switchgears",
+    "summary": "Main switches|Changeover switches|Bus-bar chambers",
+    "image": "img/print-changeover-switch-knife-type.webp",
+    "sections": [
+     {
+      "heading": "Changeover switches",
+      "line": "U-type and knife-type, *up to 200A*",
+      "photos": [
+       [
+        {
+         "name": "U-type",
+         "sub": "",
+         "image": "img/print-changeover-switch-u-type.webp",
+         "series": [
+          "Lite",
+          "Classic"
+         ]
+        },
+        {
+         "name": "Knife-type",
+         "sub": "",
+         "image": "img/print-changeover-switch-knife-type.webp",
+         "series": [
+          "Pro",
+          "Ultra"
+         ]
+        }
+       ],
+       [
+        {
+         "name": "U-type",
+         "sub": "Open",
+         "image": "",
+         "series": []
+        },
+        {
+         "name": "Knife-type",
+         "sub": "Open",
+         "image": "",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "changeover-switch-dp",
+         "page": "9",
+         "label": "DP",
+         "small_label": "Double pole",
+         "first_column": "Rating",
+         "price_columns": "2",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "Small 32A",
+           "codes": [
+            "VL408",
+            "VC408",
+            "VP406",
+            "VU406"
+           ],
+           "pack": "",
+           "carton": "24"
+          },
+          {
+           "item": "Big 32A",
+           "codes": [
+            "VL409",
+            "VC409",
+            "VP407",
+            "VU407"
+           ],
+           "pack": "",
+           "carton": "24"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL410",
+            "VC410",
+            "VP408",
+            "VU408"
+           ],
+           "pack": "",
+           "carton": "8"
+          }
+         ]
+        },
+        {
+         "table": "changeover-switch-fp",
+         "page": "9",
+         "label": "FP",
+         "small_label": "Four pole",
+         "first_column": "Rating",
+         "price_columns": "2",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "32A",
+           "codes": [
+            "VL411",
+            "VC411",
+            "VP409",
+            "VU409"
+           ],
+           "pack": "",
+           "carton": "12"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL412",
+            "VC412",
+            "VP410",
+            "VU410"
+           ],
+           "pack": "",
+           "carton": "6"
+          },
+          {
+           "item": "100A",
+           "codes": [
+            "VL413",
+            "VC413",
+            "VP411",
+            "VU411"
+           ],
+           "pack": "",
+           "carton": "4 / 5"
+          },
+          {
+           "item": "200A",
+           "codes": [
+            "VL414",
+            "VC414",
+            "VP412",
+            "VU412"
+           ],
+           "pack": "",
+           "carton": "2"
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Main switches",
+      "line": "Main switch and HRC type, *up to 600A*",
+      "photos": [
+       [
+        {
+         "name": "Main switch",
+         "sub": "",
+         "image": "img/print-main-switch.webp",
+         "series": [
+          "Lite",
+          "Classic"
+         ]
+        },
+        {
+         "name": "HRC type",
+         "sub": "",
+         "image": "",
+         "series": [
+          "Pro",
+          "Ultra"
+         ]
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "main-switch-dp",
+         "page": "10",
+         "label": "DP",
+         "small_label": "Double pole",
+         "first_column": "Rating",
+         "price_columns": "2",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "Small 32A",
+           "codes": [
+            "VL401",
+            "VC401",
+            "",
+            ""
+           ],
+           "pack": "",
+           "carton": "24"
+          },
+          {
+           "item": "Big 32A",
+           "codes": [
+            "VL402",
+            "VC402",
+            "",
+            ""
+           ],
+           "pack": "",
+           "carton": "24"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL403",
+            "VC403",
+            "",
+            ""
+           ],
+           "pack": "",
+           "carton": "8"
+          }
+         ]
+        },
+        {
+         "table": "main-switch-tp",
+         "page": "10",
+         "label": "TP",
+         "small_label": "Triple pole",
+         "first_column": "Rating",
+         "price_columns": "2",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "32A",
+           "codes": [
+            "VL404",
+            "VC404",
+            "",
+            ""
+           ],
+           "pack": "",
+           "carton": "12"
+          },
+          {
+           "item": "63A",
+           "codes": [
+            "VL405",
+            "VC405",
+            "",
+            ""
+           ],
+           "pack": "",
+           "carton": "6"
+          },
+          {
+           "item": "100A",
+           "codes": [
+            "VL406",
+            "VC406",
+            "",
+            ""
+           ],
+           "pack": "",
+           "carton": "4"
+          },
+          {
+           "item": "200A",
+           "codes": [
+            "VL407",
+            "VC407",
+            "",
+            ""
+           ],
+           "pack": "",
+           "carton": "2"
+          }
+         ]
+        },
+        {
+         "table": "main-switch-hrc",
+         "page": "10",
+         "label": "HRC",
+         "small_label": "Fuse type",
+         "first_column": "Rating",
+         "price_columns": "2",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "100A",
+           "codes": [
+            "",
+            "",
+            "VP401",
+            "VU401"
+           ],
+           "pack": "",
+           "carton": "2"
+          },
+          {
+           "item": "200A",
+           "codes": [
+            "",
+            "",
+            "VP402",
+            "VU402"
+           ],
+           "pack": "",
+           "carton": "2"
+          },
+          {
+           "item": "300A",
+           "codes": [
+            "",
+            "",
+            "VP403",
+            "VU403"
+           ],
+           "pack": "",
+           "carton": "2"
+          },
+          {
+           "item": "400A",
+           "codes": [
+            "",
+            "",
+            "VP404",
+            "VU404"
+           ],
+           "pack": "",
+           "carton": "2"
+          },
+          {
+           "item": "600A",
+           "codes": [
+            "",
+            "",
+            "VP405",
+            "VU405"
+           ],
+           "pack": "",
+           "carton": "1"
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Bus-bar chambers",
+      "line": "Standard and step-type, *up to 800A*",
+      "photos": [
+       [
+        {
+         "name": "Standard",
+         "sub": "",
+         "image": "img/print-bus-bar-chamber-standard.webp",
+         "series": [
+          "Lite",
+          "Classic"
+         ]
+        },
+        {
+         "name": "Step-type",
+         "sub": "",
+         "image": "img/print-bus-bar-chamber-step-type.webp",
+         "series": [
+          "Pro",
+          "Ultra"
+         ]
+        }
+       ],
+       [
+        {
+         "name": "Standard",
+         "sub": "Open",
+         "image": "",
+         "series": []
+        },
+        {
+         "name": "Step-type",
+         "sub": "Open",
+         "image": "",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "bus-bar",
+         "page": "11",
+         "label": "Bus-bar|chambers",
+         "small_label": "",
+         "first_column": "Rating",
+         "price_columns": "2",
+         "under_price": "carton",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "32A/415V",
+           "codes": [
+            "VL415",
+            "VC415",
+            "VP413",
+            "VU413"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "63A/415V",
+           "codes": [
+            "VL416",
+            "VC416",
+            "VP414",
+            "VU414"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "100A/415V",
+           "codes": [
+            "VL417",
+            "VC417",
+            "VP415",
+            "VU415"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "200A/415V",
+           "codes": [
+            "VL418",
+            "VC418",
+            "VP416",
+            "VU416"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "300A/415V",
+           "codes": [
+            "VL419",
+            "VC419",
+            "VP417",
+            "VU417"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "400A/415V",
+           "codes": [
+            "VL420",
+            "VC420",
+            "VP418",
+            "VU418"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "500A/415V",
+           "codes": [
+            "VL421",
+            "VC421",
+            "VP419",
+            "VU419"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "600A/415V",
+           "codes": [
+            "VL422",
+            "VC422",
+            "VP420",
+            "VU420"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "800A/415V",
+           "codes": [
+            "VL423",
+            "VC423",
+            "VP421",
+            "VU421"
+           ],
+           "pack": "",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Distribution Boards",
+    "id": "distribution-boards",
+    "summary": "SPN single and double door|TPN double door|MCCB boxes",
+    "image": "img/print-board-spn-double-door-classic.webp",
+    "sections": [
+     {
+      "heading": "SPN double door",
+      "line": "*4 way to 16 way*",
+      "photos": [
+       [
+        {
+         "name": "Lite",
+         "sub": "",
+         "image": "img/print-board-spn-double-door-lite.webp",
+         "series": []
+        },
+        {
+         "name": "Classic",
+         "sub": "",
+         "image": "img/print-board-spn-double-door-classic.webp",
+         "series": []
+        },
+        {
+         "name": "Pro",
+         "sub": "",
+         "image": "",
+         "series": []
+        },
+        {
+         "name": "Ultra",
+         "sub": "",
+         "image": "img/print-board-spn-double-door-ultra.webp",
+         "series": []
+        }
+       ],
+       [
+        {
+         "name": "Lite",
+         "sub": "Open",
+         "image": "",
+         "series": []
+        },
+        {
+         "name": "Classic",
+         "sub": "Open",
+         "image": "",
+         "series": []
+        },
+        {
+         "name": "Pro",
+         "sub": "Open",
+         "image": "",
+         "series": []
+        },
+        {
+         "name": "Ultra",
+         "sub": "Open",
+         "image": "",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "spn-double-door",
+         "page": "12",
+         "label": "SPN DD",
+         "small_label": "Double door",
+         "first_column": "Ways",
+         "price_columns": "4",
+         "under_price": "carton",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "4 Way",
+           "codes": [
+            "VL505",
+            "VC505",
+            "",
+            "VU505"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "6 Way",
+           "codes": [
+            "VL506",
+            "VC506",
+            "",
+            "VU506"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "8 Way",
+           "codes": [
+            "VL507",
+            "VC507",
+            "",
+            "VU507"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "10 Way",
+           "codes": [
+            "VL508",
+            "VC508",
+            "",
+            "VU508"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "12 Way",
+           "codes": [
+            "VL509",
+            "VC509",
+            "",
+            "VU509"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "16 Way",
+           "codes": [
+            "VL510",
+            "VC510",
+            "",
+            "VU510"
+           ],
+           "pack": "",
+           "carton": ""
+          }
+         ]
+        },
+        {
+         "table": "spn-double-door-pro",
+         "page": "12",
+         "label": "SPN DD",
+         "small_label": "Double door, Pro",
+         "first_column": "Ways",
+         "price_columns": "4",
+         "under_price": "carton",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "2+4 Way",
+           "codes": [
+            "",
+            "",
+            "VP505",
+            ""
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "4+6 Way",
+           "codes": [
+            "",
+            "",
+            "VP506",
+            ""
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "6+8 Way",
+           "codes": [
+            "",
+            "",
+            "VP507",
+            ""
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "10+12 Way",
+           "codes": [
+            "",
+            "",
+            "VP508",
+            ""
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "14+16 Way",
+           "codes": [
+            "",
+            "",
+            "VP509",
+            ""
+           ],
+           "pack": "",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "TPN double door",
+      "line": "*4 way to 8 way*",
+      "photos": [
+       [
+        {
+         "name": "Lite",
+         "sub": "",
+         "image": "",
+         "series": []
+        },
+        {
+         "name": "Classic",
+         "sub": "",
+         "image": "img/print-board-tpn-double-door-classic.webp",
+         "series": []
+        },
+        {
+         "name": "Ultra",
+         "sub": "",
+         "image": "img/print-board-tpn-double-door-ultra.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "tpn-double-door",
+         "page": "13",
+         "label": "TPN DD",
+         "small_label": "Double door",
+         "first_column": "Ways",
+         "price_columns": "4",
+         "under_price": "carton",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "4 Way",
+           "codes": [
+            "VL511",
+            "VC511",
+            "",
+            "VU511"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "6 Way",
+           "codes": [
+            "VL512",
+            "VC512",
+            "",
+            "VU512"
+           ],
+           "pack": "",
+           "carton": ""
+          },
+          {
+           "item": "8 Way",
+           "codes": [
+            "VL513",
+            "VC513",
+            "",
+            "VU513"
+           ],
+           "pack": "",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Single door and MCCB",
+      "line": "SPN boards to *12 way*, MCCB boxes to *600A*",
+      "photos": [
+       [
+        {
+         "name": "SPN single door",
+         "sub": "",
+         "image": "img/print-board-spn-single-door.webp",
+         "series": []
+        },
+        {
+         "name": "MCCB box",
+         "sub": "",
+         "image": "img/print-mccb-box.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "spn-single-door",
+         "page": "13",
+         "label": "SPN SD",
+         "small_label": "Single door",
+         "first_column": "Size",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "4 Way",
+           "codes": [
+            "VL501",
+            "VC501",
+            "VP501",
+            "VU501"
+           ],
+           "pack": "",
+           "carton": "48"
+          },
+          {
+           "item": "6 Way",
+           "codes": [
+            "VL502",
+            "VC502",
+            "VP502",
+            "VU502"
+           ],
+           "pack": "",
+           "carton": "48"
+          },
+          {
+           "item": "8 Way",
+           "codes": [
+            "VL503",
+            "VC503",
+            "VP503",
+            "VU503"
+           ],
+           "pack": "",
+           "carton": "38"
+          },
+          {
+           "item": "12 Way",
+           "codes": [
+            "VL504",
+            "VC504",
+            "VP504",
+            "VU504"
+           ],
+           "pack": "",
+           "carton": "20"
+          }
+         ]
+        },
+        {
+         "table": "mccb-box",
+         "page": "13",
+         "label": "MCCB|box",
+         "small_label": "",
+         "first_column": "Size",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "100A",
+           "codes": [
+            "VL514",
+            "VC514",
+            "VP514",
+            "VU514"
+           ],
+           "pack": "",
+           "carton": "12"
+          },
+          {
+           "item": "200A",
+           "codes": [
+            "VL515",
+            "VC515",
+            "VP515",
+            "VU515"
+           ],
+           "pack": "",
+           "carton": "6"
+          },
+          {
+           "item": "300A",
+           "codes": [
+            "VL516",
+            "VC516",
+            "VP516",
+            "VU516"
+           ],
+           "pack": "",
+           "carton": "6"
+          },
+          {
+           "item": "400A",
+           "codes": [
+            "VL517",
+            "VC517",
+            "VP517",
+            "VU517"
+           ],
+           "pack": "",
+           "carton": "4"
+          },
+          {
+           "item": "600A",
+           "codes": [
+            "VL518",
+            "VC518",
+            "VP518",
+            "VU518"
+           ],
+           "pack": "",
+           "carton": "2"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Switches & Sockets",
+    "id": "switches-sockets",
+    "summary": "Switches, sockets|Extensions|Accessories",
+    "image": "img/print-socket-5-pin.webp",
+    "sections": [
+     {
+      "heading": "Switches",
+      "line": "*6A*, *16A* and *25A*",
+      "photos": [
+       [
+        {
+         "name": "Lite",
+         "sub": "",
+         "image": "img/print-switch-lite.webp",
+         "series": []
+        },
+        {
+         "name": "Classic",
+         "sub": "",
+         "image": "img/print-switch-classic.webp",
+         "series": []
+        },
+        {
+         "name": "Pro",
+         "sub": "",
+         "image": "img/print-switch-pro.webp",
+         "series": []
+        },
+        {
+         "name": "Ultra",
+         "sub": "",
+         "image": "img/print-switch-ultra.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "switches",
+         "page": "14",
+         "label": "Switches",
+         "small_label": "",
+         "first_column": "Item",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "6A 1-Way",
+           "codes": [
+            "VL601",
+            "VC601",
+            "VP601",
+            "VU601"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "6A 2-Way",
+           "codes": [
+            "VL602",
+            "VC602",
+            "VP602",
+            "VU602"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "6A Bell Push",
+           "codes": [
+            "VL603",
+            "VC603",
+            "VP603",
+            "VU603"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "16A 1-Way",
+           "codes": [
+            "VL604",
+            "VC604",
+            "VP604",
+            "VU604"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "16A 2-Way",
+           "codes": [
+            "VL605",
+            "VC605",
+            "VP605",
+            "VU605"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "25A Porcelain Base",
+           "codes": [
+            "VL606",
+            "VC606",
+            "",
+            ""
+           ],
+           "pack": "20",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Sockets",
+      "line": "*6A*, *13A* and *16A*",
+      "photos": [
+       [
+        {
+         "name": "5 pin",
+         "sub": "",
+         "image": "img/print-socket-5-pin.webp",
+         "series": []
+        },
+        {
+         "name": "6&16A multi",
+         "sub": "",
+         "image": "img/print-socket-6-16a-multi.webp",
+         "series": []
+        },
+        {
+         "name": "13A universal",
+         "sub": "",
+         "image": "img/print-socket-13a-universal.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "sockets",
+         "page": "14",
+         "label": "Sockets",
+         "small_label": "",
+         "first_column": "Item",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "6A 2 Pin Socket",
+           "codes": [
+            "VL607",
+            "VC607",
+            "VP607",
+            "VU607"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "6A 5 Pin Socket",
+           "codes": [
+            "VL608",
+            "VC608",
+            "VP608",
+            "VU608"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "13A Universal",
+           "codes": [
+            "VL609",
+            "VC609",
+            "VP609",
+            "VU609"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "6&16A Multi Socket (Porcelain Base)",
+           "codes": [
+            "VL610",
+            "VC610",
+            "VP610",
+            "VU610"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "6&16A Multi Socket (with shutter, Porcelain Base)",
+           "codes": [
+            "VL611",
+            "VC611",
+            "VP611",
+            "VU611"
+           ],
+           "pack": "10",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Extensions",
+      "line": "Cord reels and power strips",
+      "photos": [
+       [
+        {
+         "name": "Lite",
+         "sub": "",
+         "image": "img/print-cord-reel-lite.webp",
+         "series": []
+        },
+        {
+         "name": "Classic",
+         "sub": "",
+         "image": "img/print-cord-reel-classic.webp",
+         "series": []
+        },
+        {
+         "name": "Pro",
+         "sub": "",
+         "image": "img/print-cord-reel-pro.webp",
+         "series": []
+        },
+        {
+         "name": "Ultra",
+         "sub": "",
+         "image": "img/print-cord-reel-ultra.webp",
+         "series": []
+        }
+       ],
+       [
+        {
+         "name": "Power Strip 4+1",
+         "sub": "",
+         "image": "img/print-power-strip-lite.webp",
+         "series": [
+          "Lite"
+         ]
+        },
+        {
+         "name": "Power Strip 4+1",
+         "sub": "",
+         "image": "img/print-power-strip-classic.webp",
+         "series": [
+          "Classic"
+         ]
+        }
+       ],
+       [
+        {
+         "name": "Power Strip+ 4+4",
+         "sub": "",
+         "image": "img/print-power-strip-plus-4-4.webp",
+         "series": [
+          "Pro",
+          "Ultra"
+         ]
+        },
+        {
+         "name": "Power Strip+ 7+7",
+         "sub": "",
+         "image": "img/print-power-strip-plus-7-7.webp",
+         "series": [
+          "Pro",
+          "Ultra"
+         ]
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "extensions",
+         "page": "15",
+         "label": "Extensions",
+         "small_label": "Pro and Ultra:|Power Strip+",
+         "first_column": "Item",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "Cord Reel 3 Mtr",
+           "codes": [
+            "VL626",
+            "VC626",
+            "VP626",
+            "VU626"
+           ],
+           "pack": "20",
+           "carton": "80"
+          },
+          {
+           "item": "Cord Reel 6 Mtr",
+           "codes": [
+            "VL627",
+            "VC627",
+            "VP627",
+            "VU627"
+           ],
+           "pack": "20",
+           "carton": "80"
+          },
+          {
+           "item": "Power Strip 4+1",
+           "codes": [
+            "VL628",
+            "VC628",
+            "VP628",
+            "VU628"
+           ],
+           "pack": "20",
+           "carton": "80"
+          },
+          {
+           "item": "Power Strip 4+4",
+           "codes": [
+            "",
+            "",
+            "VP629",
+            "VU629"
+           ],
+           "pack": "20",
+           "carton": "80"
+          },
+          {
+           "item": "Power Strip 7+1",
+           "codes": [
+            "",
+            "",
+            "VP630",
+            "VU630"
+           ],
+           "pack": "20",
+           "carton": "80"
+          },
+          {
+           "item": "Power Strip 7+7",
+           "codes": [
+            "",
+            "",
+            "VP631",
+            "VU631"
+           ],
+           "pack": "20",
+           "carton": "80"
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Accessories",
+      "line": "Regulators, chargers, indicators and pin tops",
+      "photos": [
+       [
+        {
+         "name": "4 Step Regulator",
+         "sub": "",
+         "image": "img/print-regulator-4-step.webp",
+         "series": []
+        },
+        {
+         "name": "25A Motor Starter",
+         "sub": "",
+         "image": "img/print-motor-starter-25a.webp",
+         "series": []
+        },
+        {
+         "name": "Indicator",
+         "sub": "",
+         "image": "img/print-indicator.webp",
+         "series": []
+        }
+       ],
+       [
+        {
+         "name": "SS Combined",
+         "sub": "",
+         "image": "img/print-ss-combined-6-16a.webp",
+         "series": []
+        },
+        {
+         "name": "Pin Top",
+         "sub": "",
+         "image": "img/print-pin-top.webp",
+         "series": []
+        },
+        {
+         "name": "Male Female",
+         "sub": "",
+         "image": "img/print-pin-top-male-female.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "accessories",
+         "page": "16",
+         "label": "Accessories",
+         "small_label": "",
+         "first_column": "Item",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "Indicator",
+           "codes": [
+            "VL612",
+            "VC612",
+            "VP612",
+            "VU612"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "Blank Plate",
+           "codes": [
+            "VL613",
+            "VC613",
+            "VP613",
+            "VU613"
+           ],
+           "pack": "100",
+           "carton": ""
+          },
+          {
+           "item": "USB Charger Socket",
+           "codes": [
+            "VL614",
+            "VC614",
+            "VP614",
+            "VU614"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "USB Charger (A+C Type)",
+           "codes": [
+            "VL615",
+            "VC615",
+            "VP615",
+            "VU615"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "Key Tag",
+           "codes": [
+            "VL616",
+            "VC616",
+            "VP616",
+            "VU616"
+           ],
+           "pack": "5",
+           "carton": ""
+          },
+          {
+           "item": "4 Step Regulator",
+           "codes": [
+            "VL617",
+            "VC617",
+            "VP617",
+            "VU617"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "5 Step Regulator",
+           "codes": [
+            "VL618",
+            "VC618",
+            "VP618",
+            "VU618"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "25A Motor Starter",
+           "codes": [
+            "VL619",
+            "VC619",
+            "VP619",
+            "VU619"
+           ],
+           "pack": "10",
+           "carton": ""
+          }
+         ]
+        },
+        {
+         "table": "combined",
+         "page": "16",
+         "label": "Combined",
+         "small_label": "",
+         "first_column": "Item",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "6A SS Combined (with Box)",
+           "codes": [
+            "VL620",
+            "VC620",
+            "VP620",
+            "VU620"
+           ],
+           "pack": "5",
+           "carton": ""
+          },
+          {
+           "item": "16A SS Combined (with Box)",
+           "codes": [
+            "VL621",
+            "VC621",
+            "VP621",
+            "VU621"
+           ],
+           "pack": "–",
+           "carton": ""
+          }
+         ]
+        }
+       ],
+       [
+        {
+         "table": "pin-tops",
+         "page": "16",
+         "label": "Pin tops",
+         "small_label": "Pro and Ultra:|Plus range",
+         "first_column": "Item",
+         "price_columns": "2",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "Pin Top",
+           "codes": [
+            "VL622",
+            "VC622",
+            "VP622",
+            "VU622"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "Male Female",
+           "codes": [
+            "VL623",
+            "VC623",
+            "VP623",
+            "VU623"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "6A 3 Pin Top",
+           "codes": [
+            "VL624",
+            "VC624",
+            "VP624",
+            "VU624"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "16A 3 Pin Top",
+           "codes": [
+            "VL625",
+            "VC625",
+            "VP625",
+            "VU625"
+           ],
+           "pack": "20",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Switchplates & Holders",
+    "id": "switchplates-holders",
+    "summary": "Switchplates|Lamp holders",
+    "image": "img/print-switchplate-pro.webp",
+    "sections": [
+     {
+      "heading": "Switchplates",
+      "line": "Ultra comes in glass",
+      "photos": [
+       [
+        {
+         "name": "Lite",
+         "sub": "",
+         "image": "img/print-switchplate-lite.webp",
+         "series": []
+        },
+        {
+         "name": "Classic",
+         "sub": "",
+         "image": "img/print-switchplate-classic.webp",
+         "series": []
+        }
+       ],
+       [
+        {
+         "name": "Pro",
+         "sub": "",
+         "image": "img/print-switchplate-pro.webp",
+         "series": []
+        },
+        {
+         "name": "Ultra",
+         "sub": "",
+         "image": "img/print-switchplate-ultra-glass.webp",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "switchplates",
+         "page": "17",
+         "label": "Switchplates",
+         "small_label": "",
+         "first_column": "Module, size",
+         "price_columns": "4",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "1M  3″x3″",
+           "codes": [
+            "VL701",
+            "VC701",
+            "VP701",
+            "VU701"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "2M  3″x3″",
+           "codes": [
+            "VL702",
+            "VC702",
+            "VP702",
+            "VU702"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "3M  4″x3″",
+           "codes": [
+            "VL703",
+            "VC703",
+            "VP703",
+            "VU703"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "4M  5″x3″",
+           "codes": [
+            "VL704",
+            "VC704",
+            "VP704",
+            "VU704"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "6M  8″x3″",
+           "codes": [
+            "VL705",
+            "VC705",
+            "VP705",
+            "VU705"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "8M (Hor)  9″x3″",
+           "codes": [
+            "VL706",
+            "VC706",
+            "VP706",
+            "VU706"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "8M (Sq)  5″x5″",
+           "codes": [
+            "VL707",
+            "VC707",
+            "VP707",
+            "VU707"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "12M  8″x6″",
+           "codes": [
+            "VL708",
+            "VC708",
+            "VP708",
+            "VU708"
+           ],
+           "pack": "5",
+           "carton": ""
+          },
+          {
+           "item": "18M  9″x8″",
+           "codes": [
+            "VL709",
+            "VC709",
+            "VP709",
+            "VU709"
+           ],
+           "pack": "5",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "heading": "Lamp holders",
+      "line": "Angle, batten and ceiling",
+      "photos": [
+       [
+        {
+         "name": "Batten holder",
+         "sub": "",
+         "image": "img/print-holder-batten.webp",
+         "series": []
+        },
+        {
+         "name": "Ceiling Rose / Jumbo Ceiling Rose",
+         "sub": "",
+         "image": "",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "holders",
+         "page": "18",
+         "label": "Holders",
+         "small_label": "Pro and Ultra:|Plus range",
+         "first_column": "Item",
+         "price_columns": "2",
+         "under_price": "",
+         "pack_heading": "",
+         "rows": [
+          {
+           "item": "Angle",
+           "codes": [
+            "VL710",
+            "VC710",
+            "VP710",
+            "VU710"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "Batten",
+           "codes": [
+            "VL711",
+            "VC711",
+            "VP711",
+            "VU711"
+           ],
+           "pack": "6",
+           "carton": "120"
+          },
+          {
+           "item": "Jumbo Batten",
+           "codes": [
+            "VL712",
+            "VC712",
+            "VP712",
+            "VU712"
+           ],
+           "pack": "20",
+           "carton": ""
+          },
+          {
+           "item": "4″x4″ Sq Batten",
+           "codes": [
+            "VL713",
+            "VC713",
+            "VP713",
+            "VU713"
+           ],
+           "pack": "10",
+           "carton": ""
+          },
+          {
+           "item": "Ceiling Rose / (Jumbo Ceiling Rose)",
+           "codes": [
+            "VL714",
+            "VC714",
+            "VP714",
+            "VU714"
+           ],
+           "pack": "10",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Wires & Cables",
+    "id": "wires-cables",
+    "summary": "Wires|Cables, coming soon",
+    "image": "",
+    "sections": [
+     {
+      "heading": "Wires & Cables",
+      "line": "*1.0 to 10 sq mm*",
+      "photos": [
+       [
+        {
+         "name": "Wires",
+         "sub": "90 metre coil",
+         "image": "",
+         "series": []
+        },
+        {
+         "name": "Cables",
+         "sub": "Coming soon",
+         "image": "",
+         "series": []
+        }
+       ]
+      ],
+      "blocks": [
+       [
+        {
+         "table": "wires",
+         "page": "18",
+         "label": "Wires",
+         "small_label": "",
+         "first_column": "Size",
+         "price_columns": "1",
+         "under_price": "",
+         "pack_heading": "Coil",
+         "rows": [
+          {
+           "item": "1.0 sq mm",
+           "codes": [
+            "VL801",
+            "VC801",
+            "VP801",
+            "VU801"
+           ],
+           "pack": "90 mtr",
+           "carton": ""
+          },
+          {
+           "item": "1.5 sq mm",
+           "codes": [
+            "VL802",
+            "VC802",
+            "VP802",
+            "VU802"
+           ],
+           "pack": "90 mtr",
+           "carton": ""
+          },
+          {
+           "item": "2.5 sq mm",
+           "codes": [
+            "VL803",
+            "VC803",
+            "VP803",
+            "VU803"
+           ],
+           "pack": "90 mtr",
+           "carton": ""
+          },
+          {
+           "item": "4.0 sq mm",
+           "codes": [
+            "VL804",
+            "VC804",
+            "VP804",
+            "VU804"
+           ],
+           "pack": "90 mtr",
+           "carton": ""
+          },
+          {
+           "item": "6.0 sq mm",
+           "codes": [
+            "VL805",
+            "VC805",
+            "VP805",
+            "VU805"
+           ],
+           "pack": "90 mtr",
+           "carton": ""
+          },
+          {
+           "item": "10 sq mm",
+           "codes": [
+            "VL806",
+            "VC806",
+            "VP806",
+            "VU806"
+           ],
+           "pack": "90 mtr",
+           "carton": ""
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Fans",
+    "id": "fans",
+    "summary": "Coming soon",
+    "image": "",
+    "sections": []
+   }
+  ],
+  "price_note": "MRP in ₹ from 28 December 2026, inclusive of all taxes"
+ },
+ "main_pdf": "pdf/Vivcon-Main-Catalogue.pdf"
 }
